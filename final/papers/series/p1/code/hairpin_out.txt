@@ -1,0 +1,51 @@
+landmarks: q_F=511.25  q_dag=531.25  q_U=539.25 nm; units = 20 records (junction chains, sensitivity only: [[0], [1], [2], [3, 4], [5], [6], [7], [8, 9], [10], [11, 12, 13], [14], [15], [16], [17, 18], [19]])
+surrogate: kappa_exact=5.945 s^-1, exact f noise-free=2.05e-04, exact f with noise=0.00540, noise_sd=2.26 nm (unfolded well 2.02), t_max=0.08373 s, n_rep=200, invalid fits=1
+  surrogate kappa_tail: mean=5.9501 sd=0.567 [5%,95%]=[5.0441,6.866]
+  surrogate f: mean=0.0054241 sd=0.000256 [5%,95%]=[0.0050403,0.0058458]
+  surrogate kappa_tau: mean=0.99463 sd=0.00089 [5%,95%]=[0.99322,0.99614]
+  surrogate eq16_gap: mean=4.912e-05 sd=0.000935 [5%,95%]=[-0.0014985,0.0015706]
+  surrogate kappa_core: mean=5.9343 sd=0.517 [5%,95%]=[5.1272,6.7917]
+  surrogate ratio_core_tail: mean=0.99849 sd=0.0377 [5%,95%]=[0.93843,1.0641]
+  surrogate max_keff_rise: mean=0.40456 sd=0.391 [5%,95%]=[0.064314,1.0641]
+  surrogate ks_D: mean=0.074978 sd=0.0208 [5%,95%]=[0.047871,0.11445]
+  surrogate w_dag: mean=0.0046158 sd=0.000496 [5%,95%]=[0.0038288,0.0054042]
+  surrogate decay_before_20us: mean=0.0054608 sd=0.000234 [5%,95%]=[0.005109,0.0058795]
+  surrogate decay_before_ta: mean=0.0056861 sd=0.000303 [5%,95%]=[0.0052313,0.0062202]
+  surrogate tau_int_tail_share: mean=0.60827 sd=0.0287 [5%,95%]=[0.5623,0.65521]
+  surrogate fast_part: mean=0.0054155 sd=0.000238 [5%,95%]=[0.0050592,0.0058312]
+  surrogate kappa_rec: mean=7.2688 sd=0.668 [5%,95%]=[6.2411,8.3467]
+  surrogate xc_max_short: mean=9.2369e-05 sd=5.85e-05 [5%,95%]=[2.4583e-05,0.0002003]
+  surrogate xc_max_long: mean=0.00079738 sd=0.000382 [5%,95%]=[0.00033963,0.0014438]
+PRIMARY (w=10 us, global mean, records): kappa_tail=5.9699, f=0.0064424, tau_int=0.16615, kappa_tau=0.99189, one_minus_f=0.99356, eq16_gap=-0.0016717, decay_before_20us=0.0062563, decay_before_ta=0.007126, tau_int_tail_share=0.60764, fast_part=0.0065912, t_a=9.1652e-05, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95186, w_dag=0.0013403, occupation=0.42073, kappa_rec=7.191
+  bootstrap SE: kappa_tail=0.498, f=0.000294, kappa_tau=0.000913, eq16_gap=0.00084, kappa_core=0.39, ratio_core_tail=0.0353, kappa_rec=0.68, fast_part=0.000322; invalid bootstrap fits=0
+  Eq.16 gap kappa*tau_int-(1-f) = -0.00167 +- 0.00084 (bootstrap); surrogate mean 4.91e-05, sd 0.00093, 5th pct -0.00150; z_boot=-2.05, z_sur=-1.84
+  pilot draws excluded from weights: [20, 15]
+  record-centred: kappa=7.191 (+-0.68), surrogate bias factor 1.2226 -> corrected 5.882 +- 0.556 s^-1
+  T1 max kappa_eff rise = 0.627 s^-1 (surrogate 95th pct 1.06)
+  T8 KS D = 0.104 (n=91; surrogate 95th pct 0.114)
+  fast part 1-c(100us)e^(kappa 100us) = 0.00659 +- 0.00032 (surrogate mean 0.00542, 95th pct 0.00583)
+  T1b detailed balance, max|D| antisymmetric cross-correlation record x block-mean q: [20us,1ms] (7 lags) 2.61e-05: sign-flip null pct 5.7, 95th 0.0001248 (surrogate 95th 0.0002003); [1ms,t_max] (8 lags) 0.0002254: sign-flip pct 4.1, 95th 0.001583 (surrogate 95th 0.001444); n_flip=10000
+T7: occupation sd=0.197 (surrogate mean 0.193, 95th 0.234); logit C* vs folded-peak position: slope=1.61/nm, r=0.615, p=0.00388
+sens w=1us: kappa_tail=5.9707, f=0.012287, tau_int=0.16515, kappa_tau=0.98608, one_minus_f=0.98771, eq16_gap=-0.0016375, decay_before_20us=0.011917, decay_before_ta=0.013385, tau_int_tail_share=0.60758, fast_part=0.012405, t_a=0.0001607, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95173, w_dag=0.0012992, occupation=0.41974, kappa_rec=7.195
+sens w=30us: kappa_tail=5.9702, f=0.0016251, tau_int=0.16694, kappa_tau=0.99667, one_minus_f=0.99837, eq16_gap=-0.0017094, decay_before_20us=0.0018843, decay_before_ta=0.0021412, tau_int_tail_share=0.60764, fast_part=0.0017943, t_a=7.3485e-05, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95181, w_dag=0.0013144, occupation=0.42128, kappa_rec=7.189
+sens w=100us: kappa_tail=5.9714, f=-0.00012431, tau_int=0.1672, kappa_tau=0.99843, one_minus_f=1.0001, eq16_gap=-0.0016968, decay_before_20us=nan, decay_before_ta=0.00065129, tau_int_tail_share=0.60768, fast_part=5.4363e-05, t_a=0.00014142, t_b=0.0837, kappa_core=5.6824, n_core_transitions=111, ratio_core_tail=0.95161, w_dag=0.0016087, occupation=0.42129, kappa_rec=7.19
+sens q_dag-3nm: kappa_tail=5.9782, f=0.013731, tau_int=0.16471, kappa_tau=0.98468, one_minus_f=0.98627, eq16_gap=-0.0015842, decay_before_20us=0.0097696, decay_before_ta=0.015605, tau_int_tail_share=0.60717, fast_part=0.013143, t_a=0.00029292, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95054, w_dag=0.0013403, occupation=0.42471, kappa_rec=7.207
+sens q_dag+3nm: kappa_tail=5.9863, f=0.05929, tau_int=0.15693, kappa_tau=0.93942, one_minus_f=0.94071, eq16_gap=-0.0012954, decay_before_20us=0.052753, decay_before_ta=0.065086, tau_int_tail_share=0.60662, fast_part=0.058384, t_a=0.00095703, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.94925, w_dag=0.0013403, occupation=0.40623, kappa_rec=7.256
+sens unweighted fit: kappa_tail=6.3851, f=-0.0051521, tau_int=0.15742, kappa_tau=1.0052, one_minus_f=1.0052, eq16_gap=4.914e-07, decay_before_20us=0.0062563, decay_before_ta=0.007126, tau_int_tail_share=0.58589, fast_part=0.0065499, t_a=9.1652e-05, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.88996, w_dag=0.0013403, occupation=0.42073, kappa_rec=7.917
+sens t_a x0.5: kappa_tail=5.9723, f=0.0064111, tau_int=0.16609, kappa_tau=0.99194, one_minus_f=0.99359, eq16_gap=-0.0016488, decay_before_20us=0.0062563, decay_before_ta=0.006815, tau_int_tail_share=0.6075, fast_part=0.0065909, t_a=4.5826e-05, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95148, w_dag=0.0013403, occupation=0.42073, kappa_rec=7.193
+sens t_a x2: kappa_tail=5.9712, f=0.0064301, tau_int=0.16612, kappa_tau=0.99191, one_minus_f=0.99357, eq16_gap=-0.0016578, decay_before_20us=0.0062563, decay_before_ta=0.0076687, tau_int_tail_share=0.60757, fast_part=0.006591, t_a=0.0001833, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.95165, w_dag=0.0013403, occupation=0.42073, kappa_rec=7.194
+sens t_b = t_max/2: kappa_tail=5.7794, f=0.0065912, tau_int=0.17186, kappa_tau=0.99325, one_minus_f=0.99341, eq16_gap=-0.00015673, decay_before_20us=0.0062563, decay_before_ta=0.007126, tau_int_tail_share=0.78524, fast_part=0.0066101, t_a=9.1652e-05, t_b=0.04186, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.98324, w_dag=0.0013403, occupation=0.42073, kappa_rec=6.864
+sens junction chains joined: kappa_tail=5.916, f=0.0064684, tau_int=0.16769, kappa_tau=0.99204, one_minus_f=0.99353, eq16_gap=-0.0014904, decay_before_20us=0.006256, decay_before_ta=0.0071247, tau_int_tail_share=0.61028, fast_part=0.006595, t_a=9.1652e-05, t_b=0.08373, kappa_core=5.6825, n_core_transitions=111, ratio_core_tail=0.96053, w_dag=0.0013403, occupation=0.42073, kappa_rec=6.88
+sens cluster-bootstrap SE (junction chains): kappa_tail=0.565, f=0.000358, kappa_tau=0.000916, eq16_gap=0.000798, kappa_core=0.456, ratio_core_tail=0.038, kappa_rec=0.711, fast_part=0.000394
+sens cores d=1.5nm smooth=30us: kappa_core=5.683 n=111 ratio=0.952 w_dag=0.0026
+sens cores d=1.5nm smooth=100us: kappa_core=5.682 n=111 ratio=0.952 w_dag=0.0019
+sens cores d=1.5nm smooth=300us: kappa_core=5.682 n=111 ratio=0.952 w_dag=0.0032
+sens cores d=3.0nm smooth=30us: kappa_core=5.888 n=115 ratio=0.986 w_dag=0.0024
+sens cores d=3.0nm smooth=300us: kappa_core=5.682 n=111 ratio=0.952 w_dag=0.002
+sens cores d=6.0nm smooth=30us: kappa_core=11.63 n=227 ratio=1.948 w_dag=0.0027
+sens cores d=6.0nm smooth=100us: kappa_core=5.785 n=113 ratio=0.969 w_dag=0.00087
+sens cores d=6.0nm smooth=300us: kappa_core=5.682 n=111 ratio=0.952 w_dag=0.0013
+threshold dwell rate at 1 us: 3643 s^-1 (70981 flips; 610 x kappa_tail)
+threshold dwell rate at 10 us: 521.6 s^-1 (10169 flips; 87.4 x kappa_tail)
+threshold dwell rate at 100 us: 6.511 s^-1 (127 flips; 1.09 x kappa_tail)
+CONCLUSION: {"T1_monotonicity_not_rejected": true, "T1b_crosscorr_symmetry_short_not_rejected_signflip": true, "T1b_crosscorr_symmetry_long_not_rejected_signflip": true, "T2_tail_window_found": true, "T5_core_tail_consistent_2se": true, "Eq16_gap_consistent_2se": true, "T8_core_dwells_exponential_not_rejected": true, "T7_occupation_spread_within_null": true, "T7_force_proxy_correlation_significant": true}

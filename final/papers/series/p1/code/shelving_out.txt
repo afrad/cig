@@ -1,0 +1,129 @@
+Certified example 2: three-level V (electron-shelving) atom; rates in units of Gamma_e (= 2pi x 20 MHz, illustrative)
+Norms: *_estimate = optimized over pure inputs (lower estimate); *_upper = sqrt(3)||.||_2->2 (rigorous); certification uses *_upper.
+==============================================================================================================
+
+### Variant A_incoherent
+
+  xi = 0.001  params: Omega=1, Gamma_e=1, r_gd=0.001, r_dg=0.001
+   Premise I : kappa = 0.001666 (2.094e+05 s^-1), Delta = 0.2507, eps = 0.006645, lambda_2 = -0.2507-0.4332i (coherence weight 1.000); guards: condV=2.2e+00, Im_lambda1_over_kappa=4.6e-15, roundoff_over_kappa=5.3e-13
+   Q* = 0.400040; spectral Gamma_+ = 0.0006666, Gamma_- = 0.0009997 (8.376e+04, 1.256e+05 s^-1)
+   Premise II(a): gamma_R = 0.001 (/kappa 0.6002), gamma_O = 0.0006666 (/kappa 0.4); sigma_O eigenvalues 0.1275, 0.8725 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5005
+   leak/spectral: gamma_R/Gamma_- = 1.0003334, gamma_O/Gamma_+ = 1.0000001
+   (alpha): l_R = 0.001 (coherence part 0), l_O = 0.0006666 (coherence part 0); l_R/kappa = 0.6002, l_O/kappa = 0.4
+   Lemma A constants: C1 estimate 0.8568, C1_upper 1.403; K estimate 1.001, K_upper 2.16; ||P_fast|| estimate 1.774; C1_upper gamma/Delta = 0.005594 (R), 0.003729 (O)
+   Lemma A (certified, C1_upper): delta_R = 0.0006667 <= 0.005626; delta_O = 3.314e-07 <= 0.003743: yes  [estimate with C1 estimate: 0.003429, 0.002283]; delta/eps = 0.1003, delta/sqrt(eps) = 0.008179
+   P1 Eq. (10): residuals 2.2e-16 (Gamma_-), 2.4e-14 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 4.426e-08, 0.6, 0; Gamma_+/kappa terms = -4.463e-11, 0.4, 0 (sum residual 2.4e-14)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.2507; Delta_coh/Delta = 1.000000 (>= 1: yes); Delta_coh/Delta_intra = 0.5010; coherence block L-invariant: yes
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 1.8e-14; Markov kappa_M/kappa - 1 = 1.108e-07; rate-equation kappa_AE/kappa - 1 = 0.0002667
+   confinement from sigma_O at t=10/Delta: error 1.7e-05 <= certified bound 0.002882 (estimate 0.001335): yes
+   confinement from sigma_O at t=1/kappa: error 0.0001685 <= certified bound 0.002882 (estimate 0.001335): yes
+   confinement from sigma_R at t=10/Delta: error 0.0006409 <= certified bound 0.002882 (estimate 0.001335): yes
+   confinement from sigma_R at t=1/kappa: error 0.0004137 <= certified bound 0.002882 (estimate 0.001335): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 1.000000; amplitudes real >= 0: NO; kappa_TST/kappa = 1; kappa_eff/kappa at 1,3,10/Delta = 0.99999, 1.00000, 1.00000; min over t >= 1/Delta 0.99999 at t = 1/Delta
+            tau_int kappa = 0.99999982 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000000); max |fast amplitude| = 2.34e-07; bracket/kappa = [1.000000, 1.000000] contains kappa: NO (violation/kappa 3.096e-10 [>= 0], roundoff guard/kappa 5.3e-13, below roundoff: NO; margins (kappa-lo)/kappa = -3.096e-10, (hi-kappa)/kappa = 0.000e+00; empty: yes); ||[Pi, omega*]|| = 3.49e-17
+
+  xi = 0.0001  params: Omega=1, Gamma_e=1, r_gd=0.0001, r_dg=0.0001
+   Premise I : kappa = 0.0001667 (2.094e+04 s^-1), Delta = 0.2501, eps = 0.0006664, lambda_2 = -0.2501+0.4330i (coherence weight 1.000); guards: condV=2.1e+00, Im_lambda1_over_kappa=2.9e-14, roundoff_over_kappa=4.9e-12
+   Q* = 0.400004; spectral Gamma_+ = 6.667e-05, Gamma_- = 0.0001 (8377, 1.257e+04 s^-1)
+   Premise II(a): gamma_R = 0.0001 (/kappa 0.6), gamma_O = 6.667e-05 (/kappa 0.4); sigma_O eigenvalues 0.1273, 0.8727 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5
+   leak/spectral: gamma_R/Gamma_- = 1.0000333, gamma_O/Gamma_+ = 1
+   (alpha): l_R = 0.0001 (coherence part 0), l_O = 6.667e-05 (coherence part 0); l_R/kappa = 0.6, l_O/kappa = 0.4
+   Lemma A constants: C1 estimate 0.856, C1_upper 1.401; K estimate 1, K_upper 2.16; ||P_fast|| estimate 1.774; C1_upper gamma/Delta = 0.0005604 (R), 0.0003736 (O)
+   Lemma A (certified, C1_upper): delta_R = 6.667e-05 <= 0.0005607; delta_O = 3.313e-09 <= 0.0003737: yes  [estimate with C1 estimate: 0.0003424, 0.0002283]; delta/eps = 0.1, delta/sqrt(eps) = 0.002582
+   P1 Eq. (10): residuals 1.2e-15 (Gamma_-), 2.5e-13 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 4.443e-10, 0.6, 0; Gamma_+/kappa terms = -4.443e-14, 0.4, 0 (sum residual 2.5e-13)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.2501; Delta_coh/Delta = 1.000000 (>= 1: yes); Delta_coh/Delta_intra = 0.5001; coherence block L-invariant: yes
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 3.8e-14; Markov kappa_M/kappa - 1 = 1.111e-09; rate-equation kappa_AE/kappa - 1 = 2.667e-05
+   confinement from sigma_O at t=10/Delta: error 1.757e-07 <= certified bound 0.000288 (estimate 0.0001334): yes
+   confinement from sigma_O at t=1/kappa: error 1.686e-05 <= certified bound 0.000288 (estimate 0.0001334): yes
+   confinement from sigma_R at t=10/Delta: error 6.64e-05 <= certified bound 0.000288 (estimate 0.0001334): yes
+   confinement from sigma_R at t=1/kappa: error 4.138e-05 <= certified bound 0.000288 (estimate 0.0001334): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 1.000000; amplitudes real >= 0: NO; kappa_TST/kappa = 1; kappa_eff/kappa at 1,3,10/Delta = 1.00000, 1.00000, 1.00000; min over t >= 1/Delta 1.00000 at t = 1/Delta
+            tau_int kappa = 1.00000000 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000000); max |fast amplitude| = 2.34e-09; bracket/kappa = [1.000000, 1.000000] contains kappa: NO (violation/kappa 3.087e-13 [>= 0], roundoff guard/kappa 4.9e-12, below roundoff: yes; margins (kappa-lo)/kappa = -3.087e-13, (hi-kappa)/kappa = 0.000e+00; empty: yes); ||[Pi, omega*]|| = 1.80e-16
+
+  xi = 1e-06  params: Omega=1, Gamma_e=1, r_gd=1e-06, r_dg=1e-06
+   Premise I : kappa = 1.667e-06 (209.4 s^-1), Delta = 0.25, eps = 6.667e-06, lambda_2 = -0.2500-0.4330i (coherence weight 1.000); guards: condV=2.2e+00, Im_lambda1_over_kappa=7.7e-12, roundoff_over_kappa=5.3e-10
+   Q* = 0.400000; spectral Gamma_+ = 6.667e-07, Gamma_- = 1e-06 (83.78, 125.7 s^-1)
+   Premise II(a): gamma_R = 1e-06 (/kappa 0.6), gamma_O = 6.667e-07 (/kappa 0.4); sigma_O eigenvalues 0.1273, 0.8727 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5
+   leak/spectral: gamma_R/Gamma_- = 1.0000003, gamma_O/Gamma_+ = 1
+   (alpha): l_R = 1e-06 (coherence part 0), l_O = 6.667e-07 (coherence part 0); l_R/kappa = 0.6, l_O/kappa = 0.4
+   Lemma A constants: C1 estimate 0.8559, C1_upper 1.401; K estimate 1, K_upper 2.16; ||P_fast|| estimate 1.774; C1_upper gamma/Delta = 5.605e-06 (R), 3.737e-06 (O)
+   Lemma A (certified, C1_upper): delta_R = 6.667e-07 <= 5.605e-06; delta_O = 3.318e-13 <= 3.737e-06: yes  [estimate with C1 estimate: 3.424e-06, 2.282e-06]; delta/eps = 0.1, delta/sqrt(eps) = 0.0002582
+   P1 Eq. (10): residuals 6.4e-16 (Gamma_-), 3.4e-11 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 4.443e-14, 0.6, 0; Gamma_+/kappa terms = 2.992e-17, 0.4, 0 (sum residual 3.4e-11)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.25; Delta_coh/Delta = 1.000000 (>= 1: yes); Delta_coh/Delta_intra = 0.5000; coherence block L-invariant: yes
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 2.3e-11; Markov kappa_M/kappa - 1 = 2.285e-11; rate-equation kappa_AE/kappa - 1 = 2.667e-07
+   confinement from sigma_O at t=10/Delta: error 1.763e-11 <= certified bound 2.88e-06 (estimate 1.333e-06): yes
+   confinement from sigma_O at t=1/kappa: error 1.686e-07 <= certified bound 2.88e-06 (estimate 1.333e-06): yes
+   confinement from sigma_R at t=10/Delta: error 6.666e-07 <= certified bound 2.88e-06 (estimate 1.333e-06): yes
+   confinement from sigma_R at t=1/kappa: error 4.138e-07 <= certified bound 2.88e-06 (estimate 1.333e-06): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 1.000000; amplitudes real >= 0: yes; kappa_TST/kappa = 1; kappa_eff/kappa at 1,3,10/Delta = 1.00000, 1.00000, 1.00000; min over t >= 1/Delta 1.00000 at t = 1/Delta
+            tau_int kappa = 1.00000000 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000000); max |fast amplitude| = 2.34e-13; bracket/kappa = [1.000000, 1.000000] contains kappa: NO (violation/kappa 1.329e-11 [>= 0], roundoff guard/kappa 5.3e-10, below roundoff: yes; margins (kappa-lo)/kappa = 0.000e+00, (hi-kappa)/kappa = -1.329e-11; empty: yes); ||[Pi, omega*]|| = 8.79e-17
+
+### Variant B_coherent
+
+  xi = 0.001  params: Omega=1, Gamma_e=1, Omega_d=0.03162, Gamma_d=0.001
+   Premise I : kappa = 0.002332 (2.931e+05 s^-1), Delta = 0.2501, eps = 0.009325, lambda_2 = -0.2501-0.4335i (coherence weight 0.998); guards: condV=2.3e+00, Im_lambda1_over_kappa=4.1e-14, roundoff_over_kappa=3.9e-13
+   Q* = 0.143102; spectral Gamma_+ = 0.0003338, Gamma_- = 0.001999 (4.194e+04, 2.512e+05 s^-1)
+   Premise II(a): gamma_R = 0.001 (/kappa 0.4287), gamma_O = 0 (/kappa 0); sigma_O eigenvalues 0.1273, 0.8727 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5
+   leak/spectral: gamma_R/Gamma_- = 0.50033638, gamma_O/Gamma_+ = 0
+   (alpha): l_R = 0.03164 (coherence part 0.03162), l_O = 0.02357 (coherence part 0.02357); l_R/kappa = 13.56, l_O/kappa = 10.11
+   Lemma A constants: C1 estimate 0.8804, C1_upper 1.404; K estimate 1.008, K_upper 2.161; ||P_fast|| estimate 1.786; C1_upper gamma/Delta = 0.005615 (R), 0 (O)
+   Lemma A (certified, C1_upper): delta_R = 0.08989 <= 0.1787; delta_O = 0.04715 <= 0.1323: yes  [estimate with C1 estimate: 0.1118, 0.08297]; delta/eps = 9.64, delta/sqrt(eps) = 0.9309
+   P1 Eq. (10): residuals 2.2e-15 (Gamma_-), 2.1e-14 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 9.229e-06, 0.4283, 0.4286; Gamma_+/kappa terms = 0.0006706, 0, 0.1424 (sum residual 2.2e-14)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.2505; Delta_coh/Delta = 1.001523 (>= 1: yes); Delta_coh/Delta_intra = 0.5010; coherence block L-invariant: NO
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 9.3e-16; Markov kappa_M/kappa - 1 = 0.0006716
+   confinement from sigma_O at t=10/Delta: error 0.04567 <= certified bound 0.4269 (estimate 0.1991): yes
+   confinement from sigma_O at t=1/kappa: error 0.0355 <= certified bound 0.4269 (estimate 0.1991): yes
+   confinement from sigma_R at t=10/Delta: error 0.07962 <= certified bound 0.4269 (estimate 0.1991): yes
+   confinement from sigma_R at t=1/kappa: error 0.01878 <= certified bound 0.4269 (estimate 0.1991): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 0.999981; amplitudes real >= 0: NO; kappa_TST/kappa = 0.5003; kappa_eff/kappa at 1,3,10/Delta = 1.13620, 0.97490, 0.99998; min over t >= 1/Delta 0.97487 at t = 3.02/Delta
+            tau_int kappa = 0.99999209 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000008); max |fast amplitude| = 1.35e-03; bracket/kappa = [0.999989, 0.999984] contains kappa: NO (violation/kappa 1.573e-05 [>= 0], roundoff guard/kappa 3.9e-13, below roundoff: NO; margins (kappa-lo)/kappa = 1.094e-05, (hi-kappa)/kappa = -1.573e-05; empty: yes); ||[Pi, omega*]|| = 1.35e-02
+
+  xi = 0.0001  params: Omega=1, Gamma_e=1, Omega_d=0.01, Gamma_d=0.0001
+   Premise I : kappa = 0.0002333 (2.932e+04 s^-1), Delta = 0.25, eps = 0.0009333, lambda_2 = -0.2500+0.4331i (coherence weight 1.000); guards: condV=2.3e+00, Im_lambda1_over_kappa=2.9e-14, roundoff_over_kappa=3.9e-12
+   Q* = 0.142882; spectral Gamma_+ = 3.334e-05, Gamma_- = 0.0002 (4189, 2.513e+04 s^-1)
+   Premise II(a): gamma_R = 0.0001 (/kappa 0.4286), gamma_O = 0 (/kappa 0); sigma_O eigenvalues 0.1273, 0.8727 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5
+   leak/spectral: gamma_R/Gamma_- = 0.50003336, gamma_O/Gamma_+ = 0
+   (alpha): l_R = 0.01 (coherence part 0.01), l_O = 0.007454 (coherence part 0.007454); l_R/kappa = 42.86, l_O/kappa = 31.95
+   Lemma A constants: C1 estimate 0.8632, C1_upper 1.402; K estimate 1.001, K_upper 2.16; ||P_fast|| estimate 1.778; C1_upper gamma/Delta = 0.0005606 (R), 0 (O)
+   Lemma A (certified, C1_upper): delta_R = 0.02832 <= 0.05609; delta_O = 0.01491 <= 0.04178: yes  [estimate with C1 estimate: 0.03454, 0.02574]; delta/eps = 30.35, delta/sqrt(eps) = 0.9271
+   P1 Eq. (10): residuals 1.4e-14 (Gamma_-), 2.1e-13 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 9.209e-08, 0.4285, 0.4286; Gamma_+/kappa terms = 6.671e-05, 0, 0.1428 (sum residual 2.1e-13)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.25; Delta_coh/Delta = 1.000153 (>= 1: yes); Delta_coh/Delta_intra = 0.5001; coherence block L-invariant: NO
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 1.8e-14; Markov kappa_M/kappa - 1 = 6.672e-05
+   confinement from sigma_O at t=10/Delta: error 0.01487 <= certified bound 0.1259 (estimate 0.05834): yes
+   confinement from sigma_O at t=1/kappa: error 0.01119 <= certified bound 0.1259 (estimate 0.05834): yes
+   confinement from sigma_R at t=10/Delta: error 0.02798 <= certified bound 0.1259 (estimate 0.05834): yes
+   confinement from sigma_R at t=1/kappa: error 0.005899 <= certified bound 0.1259 (estimate 0.05834): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 1.000000; amplitudes real >= 0: NO; kappa_TST/kappa = 0.5; kappa_eff/kappa at 1,3,10/Delta = 1.13454, 0.97562, 0.99999; min over t >= 1/Delta 0.97559 at t = 3.02/Delta
+            tau_int kappa = 0.99999992 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000000); max |fast amplitude| = 1.35e-04; bracket/kappa = [1.000000, 0.999986] contains kappa: NO (violation/kappa 1.420e-05 [>= 0], roundoff guard/kappa 3.9e-12, below roundoff: NO; margins (kappa-lo)/kappa = 1.089e-07, (hi-kappa)/kappa = -1.420e-05; empty: yes); ||[Pi, omega*]|| = 4.29e-03
+
+  xi = 1e-06  params: Omega=1, Gamma_e=1, Omega_d=0.001, Gamma_d=1e-06
+   Premise I : kappa = 2.333e-06 (293.2 s^-1), Delta = 0.25, eps = 9.333e-06, lambda_2 = -0.2500+0.4330i (coherence weight 1.000); guards: condV=2.3e+00, Im_lambda1_over_kappa=7.1e-12, roundoff_over_kappa=3.9e-10
+   Q* = 0.142857; spectral Gamma_+ = 3.333e-07, Gamma_- = 2e-06 (41.89, 251.3 s^-1)
+   Premise II(a): gamma_R = 1e-06 (/kappa 0.4286), gamma_O = 0 (/kappa 0); sigma_O eigenvalues 0.1273, 0.8727 (>0); bright algebra dim = 4 (4 = irreducible); Delta_intra(bright) = 0.5
+   leak/spectral: gamma_R/Gamma_- = 0.50000033, gamma_O/Gamma_+ = 0
+   (alpha): l_R = 0.001 (coherence part 0.001), l_O = 0.0007454 (coherence part 0.0007454); l_R/kappa = 428.6, l_O/kappa = 319.4
+   Lemma A constants: C1 estimate 0.8566, C1_upper 1.401; K estimate 1, K_upper 2.16; ||P_fast|| estimate 1.775; C1_upper gamma/Delta = 5.605e-06 (R), 0 (O)
+   Lemma A (certified, C1_upper): delta_R = 0.002829 <= 0.005605; delta_O = 0.001491 <= 0.004178: yes  [estimate with C1 estimate: 0.003427, 0.002554]; delta/eps = 303.1, delta/sqrt(eps) = 0.9259
+   P1 Eq. (10): residuals 4.4e-14 (Gamma_-), 1.0e-10 (Gamma_+); Gamma_-/kappa terms (align, pop, coh) = 9.206e-12, 0.4286, 0.4286; Gamma_+/kappa terms = 6.667e-07, 0, 0.1429 (sum residual 1.0e-10)
+   coherence-decay diagnostic (eigenvalues of the compression P_coh L P_coh, not a certification): Delta_coh = 0.25; Delta_coh/Delta = 1.000002 (>= 1: yes); Delta_coh/Delta_intra = 0.5000; coherence block L-invariant: NO
+   NZ (QSD refs): s(-kappa)/kappa - 1 = 1.5e-11; Markov kappa_M/kappa - 1 = 6.667e-07
+   confinement from sigma_O at t=10/Delta: error 0.001491 <= certified bound 0.01226 (estimate 0.005674): yes
+   confinement from sigma_O at t=1/kappa: error 0.001117 <= certified bound 0.01226 (estimate 0.005674): yes
+   confinement from sigma_R at t=10/Delta: error 0.002828 <= certified bound 0.01226 (estimate 0.005674): yes
+   confinement from sigma_R at t=1/kappa: error 0.0005882 <= certified bound 0.01226 (estimate 0.005674): yes
+   P1 sec. 5.2 (Lueders; check, not theorem): sum a_k = 1.000000; slow amplitude 1-f = 1.000000; amplitudes real >= 0: NO; kappa_TST/kappa = 0.5; kappa_eff/kappa at 1,3,10/Delta = 1.13435, 0.97570, 0.99999; min over t >= 1/Delta 0.97567 at t = 3.02/Delta
+            tau_int kappa = 1.00000000 (kappa_M,rec/kappa = 1/(tau_int kappa) = 1.000000); max |fast amplitude| = 1.35e-06; bracket/kappa = [1.000000, 0.999986] contains kappa: NO (violation/kappa 1.404e-05 [>= 0], roundoff guard/kappa 3.9e-10, below roundoff: NO; margins (kappa-lo)/kappa = 1.089e-11, (hi-kappa)/kappa = -1.404e-05; empty: yes); ||[Pi, omega*]|| = 4.29e-04
+
+==============================================================================================================
+CONCLUSION (generated from the rows above)
+ - Premise I in every kept row: eps = A_incoherent: 6.64e-03, 6.66e-04, 6.67e-06; B_coherent: 9.33e-03, 9.33e-04, 9.33e-06; slow eigenvalue real to 8e-12 relative.
+ - Identity P1 Eq. (10) (both directions), max relative residual, rounded up: A_incoherent <= 4e-11, B_coherent <= 2e-10; NZ kappa = s(-kappa) to 2.3e-11.
+ - A_incoherent Lemma A, certified with C1_upper (xi = 0.001, 0.0001, 1e-06): delta_R 0.0006667 <= 0.005626, delta_O 3.314e-07 <= 0.003743; delta_R 6.667e-05 <= 0.0005607, delta_O 3.313e-09 <= 0.0003737; delta_R 6.667e-07 <= 5.605e-06, delta_O 3.318e-13 <= 3.737e-06; holds in every row: True; C1 estimate = 0.8568, 0.8560, 0.8559, C1_upper = 1.4028, 1.4014, 1.4013.
+ - B_coherent Lemma A, certified with C1_upper (xi = 0.001, 0.0001, 1e-06): delta_R 0.08989 <= 0.1787, delta_O 0.04715 <= 0.1323; delta_R 0.02832 <= 0.05609, delta_O 0.01491 <= 0.04178; delta_R 0.002829 <= 0.005605, delta_O 0.001491 <= 0.004178; holds in every row: True; C1 estimate = 0.8804, 0.8632, 0.8566, C1_upper = 1.4044, 1.4016, 1.4013.
+ - A_incoherent: l_R/kappa = 0.6002, 0.6, 0.6; l_O/kappa = 0.4, 0.4, 0.4; gamma_R/Gamma_- = 1.0003334, 1.0000333, 1.0000003; gamma_O/Gamma_+ = 1.0000001, 1, 1; coherence term's share of Gamma_+ = 0.00 %, 0.00 %, 0.00 %; delta/eps = 0.1, 0.1, 0.1, delta/sqrt(eps) = 0.00818, 0.00258, 0.000258 (finite-xi values; none is claimed as an exact equality).
+ - A_incoherent coherence-decay diagnostic (compression eigenvalues; block L-invariant: [True, True, True]; not a certification, and no step of the reduction uses it): Delta_coh/Delta = 1.000000, 1.000000, 1.000000, Delta_coh/Delta_intra(bright) = 0.5010, 0.5001, 0.5000.
+ - B_coherent: l_R/kappa = 13.56, 42.86, 428.6; l_O/kappa = 10.11, 31.95, 319.4; gamma_R/Gamma_- = 0.50033638, 0.50003336, 0.50000033; gamma_O/Gamma_+ = 0, 0, 0; coherence term's share of Gamma_+ = 99.53 %, 99.95 %, 100.00 %; delta/eps = 9.64, 30.3, 303, delta/sqrt(eps) = 0.931, 0.927, 0.926 (finite-xi values; none is claimed as an exact equality).
+ - B_coherent coherence-decay diagnostic (compression eigenvalues; block L-invariant: [False, False, False]; not a certification, and no step of the reduction uses it): Delta_coh/Delta = 1.001523, 1.000153, 1.000002, Delta_coh/Delta_intra(bright) = 0.5010, 0.5001, 0.5000.
+ - P1 sec. 5.2 A_incoherent (Lueders protocol; generator not KMS-symmetric, so these are checks, not theorems): bracket contains kappa: [False, False, False], violations/kappa (>= 0 by construction) [3.1e-10, 3.09e-13, 1.33e-11] vs roundoff guard/kappa [5e-13, 5e-12, 5e-10] (below roundoff: [False, True, True]), empty [True, True, True]; bracket/kappa = [1.000000, 1.000000], [1.000000, 1.000000], [1.000000, 1.000000]; kappa_TST/kappa = 1, 1, 1; kappa_eff/kappa at 3/Delta = 1.000000, 1.000000, 1.000000; min kappa_eff/kappa over t >= 1/Delta = 0.999990, 0.999999, 1.000000; tau_int kappa = 0.99999982, 1.00000000, 1.00000000; max |fast amplitude| = 2.34e-07, 2.34e-09, 2.34e-13; ||[Pi, omega*]|| = 3.5e-17, 1.8e-16, 8.8e-17.
+ - P1 sec. 5.2 B_coherent (Lueders protocol; generator not KMS-symmetric, so these are checks, not theorems): bracket contains kappa: [False, False, False], violations/kappa (>= 0 by construction) [1.57e-05, 1.42e-05, 1.4e-05] vs roundoff guard/kappa [4e-13, 4e-12, 4e-10] (below roundoff: [False, False, False]), empty [True, True, True]; bracket/kappa = [0.999989, 0.999984], [1.000000, 0.999986], [1.000000, 0.999986]; kappa_TST/kappa = 0.5003, 0.5, 0.5; kappa_eff/kappa at 3/Delta = 0.974898, 0.975620, 0.975698; min kappa_eff/kappa over t >= 1/Delta = 0.974874, 0.975594, 0.975672; tau_int kappa = 0.99999209, 0.99999992, 1.00000000; max |fast amplitude| = 1.35e-03, 1.35e-04, 1.35e-06; ||[Pi, omega*]|| = 1.4e-02, 4.3e-03, 4.3e-04.
+ - Confinement (P1 Eq. (7)) with K_upper, from sigma_O and sigma_R at t = 10/Delta and 1/kappa: holds in all 24 checked cases: True; applicable in every row.

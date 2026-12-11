@@ -1,0 +1,140 @@
+Certified example 1: bistable Brownian particle (reduced units a = D = kT = 1, fixed; U0 varies)
+====================================================================================================
+
+--- U0/kT = 3: convergence in N (threshold x_c = 0) ---
+    N        kappa      Delta         eps      gamma_R      Gamma_-   gR/G-    delta_R   LemA bnd      C1      K          f   kTST/k   k/kKr
+  100      0.24225      10.48      0.0231      0.22992      0.12112  1.8982     0.0562     0.0581   2.501  1.065     0.0152    18.38  0.9007
+  200      0.24196      10.48      0.0231      0.23564      0.12098  1.9478     0.0578     0.0597   2.505  1.065     0.0152    36.74  0.8997
+  400      0.24188      10.48      0.0231      0.23868      0.12094  1.9735     0.0586     0.0605   2.506  1.065     0.0152    73.47  0.8994
+  800      0.24187      10.48      0.0231      0.24026      0.12093  1.9867      0.059     0.0609   2.506  1.065     0.0152   146.94  0.8993
+ 1600      0.24186      10.48      0.0231      0.24105      0.12093  1.9933     0.0592     0.0612   2.507  1.065     0.0152   293.87  0.8993
+
+  Reference N = 800: kappa = 0.241866, Delta = 10.485, |lambda_3| = 18.439, eps = 0.02307, C1 = 2.5065, K = ||P_slow|| = 1.0648, ||P_fast|| = 2.0648, log10(pi_min^-1/2) = 7.0
+  Kramers (leading order): kappa_K = 0.26894, kappa/kappa_K = 0.8993
+  Guards: lambda0_abs/kappa = 2.5e-11, kappa_eig_vs_dirichlet_rel = 2.9e-11, h1_backward_error = 1.0e-15, G_residual = 2.3e-12, G_Pslow = 1.6e-13
+    x_c       Q*     gR/k     gO/k    gR/G-    gO/G+   qbarO    delta_R      bnd_R    delta_O      bnd_O   C1gR/D identity (10) res         f  kTST/k
+   0.00  0.50000    0.993    0.993   1.9867   1.9867  0.5034      0.059     0.0609      0.059     0.0609   0.0574           2.7e-13    0.0152  146.94
+   0.25  0.48737    2.407    0.623   4.6946   1.2775  0.2201      0.121      0.162     0.0297     0.0373    0.139           4.6e-13    0.0314  211.44
+   0.50  0.46162    8.466    0.520  15.7259   1.1270  0.1118      0.272      0.959     0.0139      0.031     0.49           4.8e-13     0.106  549.16
+   0.75  0.38493   35.153    0.492  57.1525   1.2782  0.2168      0.637        n/a    0.00489     0.0293     2.03           2.2e-12     0.336 1754.88
+   1.00  0.20060  139.507    0.482 174.5143   2.4015  0.5847       1.32        n/a      0.004     0.0287     8.07           9.1e-13      0.73 4600.61
+  x_c=0 details: l_R = gamma_R to 0.0e+00; <Pi,r1> = 0.4962; flux-form residual 2.9e-13; 2K delta/(1-delta) = 0.133
+  NZ (QSD refs): s(-kappa)/kappa - 1 = 6.8e-12; kappa_M,QSD/kappa - 1 = 0.000103; Markov W(0) stationary Q = 0.500000 (Q* = 0.500000)
+  x_c = 0.00 confinement from sigma_O at t=10/Delta: error 0.0589 <= bound 0.133: yes
+  x_c = 0.00 confinement from sigma_O at t=1/kappa: error 0.059 <= bound 0.133: yes
+  x_c = 0.00 confinement from sigma_R at t=10/Delta: error 0.0589 <= bound 0.133: yes
+  x_c = 0.00 confinement from sigma_R at t=1/kappa: error 0.059 <= bound 0.133: yes
+  x_c = 0.25 confinement from sigma_O at t=10/Delta: error 0.0395 <= bound 0.293: yes
+  x_c = 0.25 confinement from sigma_O at t=1/kappa: error 0.059 <= bound 0.293: yes
+  x_c = 0.25 confinement from sigma_R at t=10/Delta: error 0.113 <= bound 0.293: yes
+  x_c = 0.25 confinement from sigma_R at t=1/kappa: error 0.093 <= bound 0.293: yes
+  x_c = 0.50 confinement from sigma_O at t=10/Delta: error 0.0418 <= bound 0.797: yes
+  x_c = 0.50 confinement from sigma_O at t=1/kappa: error 0.0983 <= bound 0.797: yes
+  x_c = 0.50 confinement from sigma_R at t=10/Delta: error 0.257 <= bound 0.797: yes
+  x_c = 0.50 confinement from sigma_R at t=1/kappa: error 0.198 <= bound 0.797: yes
+  x_c = 0.75 confinement from sigma_O at t=10/Delta: error 0.0733 <= bound 3.74: yes (bound >= 2: vacuous)
+  x_c = 0.75 confinement from sigma_O at t=1/kappa: error 0.215 <= bound 3.74: yes (bound >= 2: vacuous)
+  x_c = 0.75 confinement from sigma_R at t=10/Delta: error 0.618 <= bound 3.74: yes (bound >= 2: vacuous)
+  x_c = 0.75 confinement from sigma_R at t=1/kappa: error 0.468 <= bound 3.74: yes (bound >= 2: vacuous)
+  x_c = 1.00 confinement from sigma_O at t=10/Delta: error 0.137; bound not applicable (delta = 1.32 >= 1)
+  x_c = 1.00 confinement from sigma_O at t=1/kappa: error 0.424; bound not applicable (delta = 1.32 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=10/Delta: error 1.25; bound not applicable (delta = 1.32 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=1/kappa: error 0.94; bound not applicable (delta = 1.32 >= 1)
+  P1 sec. 5.2 record (x_c=0): 1-f = 0.984794; kappa_TST/kappa = 146.939 (sum rule 1.3e-14); kappa_eff/kappa at 1,3,10/Delta = 1.0778, 1.0021, 1.0000
+  P1 sec. 5.2: tau_int kappa = 0.984887; kappa_M,LE/kappa = 1/(tau_int kappa) = 1.015345; e_M = 0.01511 in [f(1-eps), f] = [0.01486, 0.01521]: yes; record bracket on kappa / kappa [(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]/kappa = [0.999906, 1.000000] contains kappa: yes
+
+--- U0/kT = 6: convergence in N (threshold x_c = 0) ---
+    N        kappa      Delta         eps      gamma_R      Gamma_-   gR/G-    delta_R   LemA bnd      C1      K          f   kTST/k   k/kKr
+  100     0.024948      20.07     0.00124     0.023199     0.012474  1.8598    0.00419     0.0042   3.616  1.005   0.000797    13.25  0.9316
+  200     0.024872      20.04     0.00124     0.023968     0.012436  1.9273    0.00434    0.00435   3.622  1.005     0.0008    26.49  0.9287
+  400     0.024853      20.03     0.00124     0.024393     0.012426  1.9630    0.00442    0.00443   3.624  1.005   0.000801    52.98  0.9280
+  800     0.024848      20.03     0.00124     0.024616     0.012424  1.9813    0.00446    0.00447   3.625  1.005   0.000801   105.96  0.9279
+ 1600     0.024847      20.03     0.00124      0.02473     0.012423  1.9906    0.00448     0.0045   3.625  1.005   0.000801   211.92  0.9278
+
+  Reference N = 800: kappa = 0.024848, Delta = 20.03, |lambda_3| = 31.239, eps = 0.001241, C1 = 3.6248, K = ||P_slow|| = 1.0049, ||P_fast|| = 2.0049, log10(pi_min^-1/2) = 12.7
+  Kramers (leading order): kappa_K = 0.02678, kappa/kappa_K = 0.9279
+  Guards: lambda0_abs/kappa = 2.1e-10, kappa_eig_vs_dirichlet_rel = 2.1e-10, h1_backward_error = 7.9e-16, G_residual = 1.7e-12, G_Pslow = 1.3e-13
+    x_c       Q*     gR/k     gO/k    gR/G-    gO/G+   qbarO    delta_R      bnd_R    delta_O      bnd_O   C1gR/D identity (10) res         f  kTST/k
+   0.00  0.50000    0.991    0.991   1.9813   1.9813  0.5047    0.00446    0.00447    0.00446    0.00447  0.00445           9.8e-14  0.000801  105.96
+   0.25  0.49892    3.991    0.568   7.9639   1.1390  0.1265     0.0138     0.0183    0.00193    0.00256   0.0179           1.4e-13   0.00281  219.12
+   0.50  0.49415   34.364    0.506  67.9344   1.0246  0.0245     0.0665      0.183   0.000933    0.00228    0.155           1.5e-12    0.0202 1462.85
+   0.75  0.45092  348.382    0.500 634.4801   1.1081  0.0975      0.357        n/a   0.000382    0.00225     1.57           3.3e-12     0.175 13686.72
+   1.00  0.21803 2485.478    0.499 3178.4807   2.2874  0.5629       1.23        n/a   0.000135    0.00225     11.2           7.0e-11      0.72 62667.95
+  x_c=0 details: l_R = gamma_R to 0.0e+00; <Pi,r1> = 0.4998; flux-form residual 2.0e-13; 2K delta/(1-delta) = 0.00901
+  NZ (QSD refs): s(-kappa)/kappa - 1 = 5.8e-12; kappa_M,QSD/kappa - 1 = 7.49e-06; Markov W(0) stationary Q = 0.500000 (Q* = 0.500000)
+  x_c = 0.00 confinement from sigma_O at t=10/Delta: error 0.00446 <= bound 0.00901: yes
+  x_c = 0.00 confinement from sigma_O at t=1/kappa: error 0.00446 <= bound 0.00901: yes
+  x_c = 0.00 confinement from sigma_R at t=10/Delta: error 0.00446 <= bound 0.00901: yes
+  x_c = 0.00 confinement from sigma_R at t=1/kappa: error 0.00446 <= bound 0.00901: yes
+  x_c = 0.25 confinement from sigma_O at t=10/Delta: error 0.00203 <= bound 0.028: yes
+  x_c = 0.25 confinement from sigma_O at t=1/kappa: error 0.00575 <= bound 0.028: yes
+  x_c = 0.25 confinement from sigma_R at t=10/Delta: error 0.0139 <= bound 0.028: yes
+  x_c = 0.25 confinement from sigma_R at t=1/kappa: error 0.0102 <= bound 0.028: yes
+  x_c = 0.50 confinement from sigma_O at t=10/Delta: error 0.0014 <= bound 0.143: yes
+  x_c = 0.50 confinement from sigma_O at t=1/kappa: error 0.0227 <= bound 0.143: yes
+  x_c = 0.50 confinement from sigma_R at t=10/Delta: error 0.0695 <= bound 0.143: yes
+  x_c = 0.50 confinement from sigma_R at t=1/kappa: error 0.0481 <= bound 0.143: yes
+  x_c = 0.75 confinement from sigma_O at t=10/Delta: error 0.00286 <= bound 1.11: yes
+  x_c = 0.75 confinement from sigma_O at t=1/kappa: error 0.125 <= bound 1.11: yes
+  x_c = 0.75 confinement from sigma_R at t=10/Delta: error 0.394 <= bound 1.11: yes
+  x_c = 0.75 confinement from sigma_R at t=1/kappa: error 0.271 <= bound 1.11: yes
+  x_c = 1.00 confinement from sigma_O at t=10/Delta: error 0.00839; bound not applicable (delta = 1.23 >= 1)
+  x_c = 1.00 confinement from sigma_O at t=1/kappa: error 0.432; bound not applicable (delta = 1.23 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=10/Delta: error 1.36; bound not applicable (delta = 1.23 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=1/kappa: error 0.935; bound not applicable (delta = 1.23 >= 1)
+  P1 sec. 5.2 record (x_c=0): 1-f = 0.999199; kappa_TST/kappa = 105.960 (sum rule 1.9e-14); kappa_eff/kappa at 1,3,10/Delta = 1.0709, 1.0021, 1.0000
+  P1 sec. 5.2: tau_int kappa = 0.999200; kappa_M,LE/kappa = 1/(tau_int kappa) = 1.000801; e_M = 0.0008004 in [f(1-eps), f] = [0.0007997, 0.0008007]: yes; record bracket on kappa / kappa [(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]/kappa = [1.000000, 1.000000] contains kappa: yes
+
+--- U0/kT = 10: convergence in N (threshold x_c = 0) ---
+    N        kappa      Delta         eps      gamma_R      Gamma_-   gR/G-    delta_R   LemA bnd      C1      K          f   kTST/k   k/kKr
+  100   0.00078934      36.39    2.17e-05    0.0007184   0.00039467  1.8203   9.39e-05   9.39e-05   4.757  1.000   1.43e-05    10.13  0.9656
+  200   0.00078501      36.23    2.17e-05   0.00074806   0.00039251  1.9059   9.85e-05   9.85e-05   4.772  1.000   1.44e-05    20.24  0.9603
+  400   0.00078393      36.18    2.17e-05   0.00076503   0.00039197  1.9518   0.000101   0.000101   4.776  1.000   1.45e-05    40.48  0.9590
+  800   0.00078366      36.17    2.17e-05    0.0007741   0.00039183  1.9756   0.000102   0.000102   4.777  1.000   1.45e-05    80.96  0.9586
+ 1600   0.00078359      36.17    2.17e-05   0.00077878    0.0003918  1.9877   0.000103   0.000103   4.777  1.000   1.45e-05   161.92  0.9585
+
+  Reference N = 800: kappa = 0.000783661, Delta = 36.173, |lambda_3| = 58.181, eps = 2.166e-05, C1 = 4.7765, K = ||P_slow|| = 1.0001, ||P_fast|| = 2.0001, log10(pi_min^-1/2) = 20.4
+  Kramers (leading order): kappa_K = 0.00081749, kappa/kappa_K = 0.9586
+  Guards: lambda0_abs/kappa = 6.0e-10, kappa_eig_vs_dirichlet_rel = 5.9e-10, h1_backward_error = 1.8e-16, G_residual = 1.2e-12, G_Pslow = 3.5e-14
+    x_c       Q*     gR/k     gO/k    gR/G-    gO/G+   qbarO    delta_R      bnd_R    delta_O      bnd_O   C1gR/D identity (10) res         f  kTST/k
+   0.00  0.50000    0.988    0.988   1.9756   1.9756  0.5062   0.000102   0.000102   0.000102   0.000102 0.000102           1.6e-13  1.45e-05   80.96
+   0.25  0.49997    7.577    0.533  15.1534   1.0665  0.0660   0.000552   0.000785   3.84e-05   5.52e-05 0.000784           2.6e-13  9.19e-05  271.75
+   0.50  0.49953  235.875    0.501 471.3120   1.0029  0.0030    0.00946      0.025   1.98e-05   5.18e-05   0.0244           4.0e-12   0.00179 6430.84
+   0.75  0.48191 8761.283    0.500 16910.6430   1.0376  0.0362      0.186       9.71   9.33e-06   5.17e-05    0.907           1.1e-10    0.0698 263284.61
+   1.00  0.22649 124278.779    0.500 160669.0029   2.2075  0.5470        1.2        n/a   2.09e-06   5.17e-05     12.9           1.4e-10     0.707 2543750.23
+  x_c=0 details: l_R = gamma_R to 0.0e+00; <Pi,r1> = 0.5000; flux-form residual 1.5e-13; 2K delta/(1-delta) = 0.000204
+  NZ (QSD refs): s(-kappa)/kappa - 1 = 3.1e-09; kappa_M,QSD/kappa - 1 = 1.73e-07; Markov W(0) stationary Q = 0.500000 (Q* = 0.500000)
+  x_c = 0.00 confinement from sigma_O at t=10/Delta: error 0.000102 <= bound 0.000205: yes
+  x_c = 0.00 confinement from sigma_O at t=1/kappa: error 0.000102 <= bound 0.000204: yes
+  x_c = 0.00 confinement from sigma_R at t=10/Delta: error 0.000102 <= bound 0.000205: yes
+  x_c = 0.00 confinement from sigma_R at t=1/kappa: error 0.000102 <= bound 0.000204: yes
+  x_c = 0.25 confinement from sigma_O at t=10/Delta: error 3.89e-05 <= bound 0.0011: yes
+  x_c = 0.25 confinement from sigma_O at t=1/kappa: error 0.000203 <= bound 0.0011: yes
+  x_c = 0.25 confinement from sigma_R at t=10/Delta: error 0.000558 <= bound 0.0011: yes
+  x_c = 0.25 confinement from sigma_R at t=1/kappa: error 0.000394 <= bound 0.0011: yes
+  x_c = 0.50 confinement from sigma_O at t=10/Delta: error 2.14e-05 <= bound 0.0191: yes
+  x_c = 0.50 confinement from sigma_O at t=1/kappa: error 0.0031 <= bound 0.0191: yes
+  x_c = 0.50 confinement from sigma_R at t=10/Delta: error 0.00977 <= bound 0.0191: yes
+  x_c = 0.50 confinement from sigma_R at t=1/kappa: error 0.00669 <= bound 0.0191: yes
+  x_c = 0.75 confinement from sigma_O at t=10/Delta: error 3.21e-05 <= bound 0.458: yes
+  x_c = 0.75 confinement from sigma_O at t=1/kappa: error 0.0642 <= bound 0.458: yes
+  x_c = 0.75 confinement from sigma_R at t=10/Delta: error 0.203 <= bound 0.458: yes
+  x_c = 0.75 confinement from sigma_R at t=1/kappa: error 0.139 <= bound 0.458: yes
+  x_c = 1.00 confinement from sigma_O at t=10/Delta: error 0.000146; bound not applicable (delta = 1.2 >= 1)
+  x_c = 1.00 confinement from sigma_O at t=1/kappa: error 0.425; bound not applicable (delta = 1.2 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=10/Delta: error 1.35; bound not applicable (delta = 1.2 >= 1)
+  x_c = 1.00 confinement from sigma_R at t=1/kappa: error 0.921; bound not applicable (delta = 1.2 >= 1)
+  P1 sec. 5.2 record (x_c=0): 1-f = 0.999986; kappa_TST/kappa = 80.960 (sum rule 2.0e-13); kappa_eff/kappa at 1,3,10/Delta = 1.0732, 1.0017, 1.0000
+  P1 sec. 5.2: tau_int kappa = 0.999986; kappa_M,LE/kappa = 1/(tau_int kappa) = 1.000014; e_M = 1.447e-05 in [f(1-eps), f] = [1.447e-05, 1.447e-05]: yes; record bracket on kappa / kappa [(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]/kappa = [1.000000, 1.000000] contains kappa: yes
+
+====================================================================================================
+CONCLUSION (generated from the rows above)
+ - Premise I holds at every barrier: eps = 2.31e-02, 1.24e-03, 2.17e-05 for U0/kT = 3, 6, 10 (real, semisimple spectrum by reversibility).
+ - Exact rate identity (P1 Eq. (10)) and mirror hold to max relative residual 1.4e-10 in every kept row (all thresholds); NZ identity kappa = s(-kappa) (P1 Eq. (S3.0)) to 3.1e-09.
+ - Lemma A: actual delta <= bound in every row where the bound applies: True; at x_c = 0, delta_R = 5.90e-02, 4.46e-03, 1.02e-04 falls with eps. Bound not applicable (C1 gamma/Delta >= 1) at (U0, x_c) = [(3.0, 0.75), (3.0, 1.0), (6.0, 0.75), (6.0, 1.0), (10.0, 1.0)].
+ - Sharp threshold at the barrier top: leak/spectral ratio gamma_R/Gamma_- at N_REF = 1.9867, 1.9813, 1.9756; with resolution (N, ratio): {'U0=3kT': [(100, 1.8982), (200, 1.9478), (400, 1.9735), (800, 1.9867), (1600, 1.9933)], 'U0=6kT': [(100, 1.8598), (200, 1.9273), (400, 1.963), (800, 1.9813), (1600, 1.9906)], 'U0=10kT': [(100, 1.8203), (200, 1.9059), (400, 1.9518), (800, 1.9756), (1600, 1.9877)]} -- it rises monotonically toward 2 as h -> 0 at every barrier (the continuum, absorbing-boundary value); raw leak rates are NOT the spectral rates; the O(1) correction is exactly the P1 Eq. (10) term.
+ - Discretization convergence between the two finest kept N (relative change): {"U0=3kT": {"N": [800, 1600], "kappa": 1.88e-05, "delta_R": 0.00343, "C1": 3.13e-05}, "U0=6kT": {"N": [800, 1600], "kappa": 4.77e-05, "delta_R": 0.0047, "C1": 2.7e-05}, "U0=10kT": {"N": [800, 1600], "kappa": 8.6e-05, "delta_R": 0.00617, "C1": 4.94e-05}}.
+ - Moved thresholds (x_c, gamma_R/Gamma_-, gamma_R/kappa, delta_R): {3.0: [(0.0, 1.987, 0.99, 0.059), (0.25, 4.695, 2.41, 0.121), (0.5, 15.726, 8.47, 0.272), (0.75, 57.152, 35.15, 0.637), (1.0, 174.514, 139.51, 1.32)], 6.0: [(0.0, 1.981, 0.99, 0.00446), (0.25, 7.964, 3.99, 0.0138), (0.5, 67.934, 34.36, 0.0665), (0.75, 634.48, 348.38, 0.357), (1.0, 3178.481, 2485.48, 1.23)], 10.0: [(0.0, 1.976, 0.99, 0.000102), (0.25, 15.153, 7.58, 0.000552), (0.5, 471.312, 235.88, 0.00946), (0.75, 16910.643, 8761.28, 0.186), (1.0, 160669.003, 124278.78, 1.2)]}. Moving x_c into the R well makes gamma_R >> kappa (Premise II(a)'s condition C1 gamma_R/Delta < 1 fails), delta_R grows and Lemma A stops applying, while P1 Eq. (10) stays exact.
+ - kappa/kappa_Kramers = 0.8993, 0.9279, 0.9586: moves monotonically toward 1 as the barrier grows (leading-order Kramers, corrections O(kT/U0)).
+ - Confinement (P1 Eq. (7)) from BOTH sigma_O and sigma_R at t = 10/Delta and 1/kappa holds in every checked (U0, x_c) row: True; checked rows (delta < 1): [(3.0, 0.0), (3.0, 0.25), (3.0, 0.5), (3.0, 0.75), (6.0, 0.0), (6.0, 0.25), (6.0, 0.5), (6.0, 0.75), (10.0, 0.0), (10.0, 0.25), (10.0, 0.5), (10.0, 0.75)], of which the bound is vacuous (>= 2) at [(3.0, 0.75)]; bound not applicable (delta >= 1): [(3.0, 1.0), (6.0, 1.0), (10.0, 1.0)].
+ - P1 sec. 5.2: kappa_eff(t) decreases monotonically to kappa: True; certificate f(1-eps) <= e_M <= f holds: True; record bracket [(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))] contains kappa in every row: True; at x_c = 0 (tau_int kappa, bracket/kappa): {3.0: {'tau_int_kappa': 0.9848865, 'bracket_over_kappa': [0.9999061, 1.0]}, 6.0: {'tau_int_kappa': 0.99919955, 'bracket_over_kappa': [0.9999997, 1.0]}, 10.0: {'tau_int_kappa': 0.99998553, 'bracket_over_kappa': [1.0, 1.0]}}.

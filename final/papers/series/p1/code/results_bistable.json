@@ -1,0 +1,3419 @@
+{
+ "model": "overdamped Brownian particle, U=U0[(x/a)^2-1]^2, box [-2a,2a] reflecting, SQRA chain",
+ "units": "a=1, D=1, kT=1 held fixed; time in a^2/D",
+ "N_REF": 800,
+ "convergence": {
+  "U0=3kT": [
+   {
+    "N": 100,
+    "U0_over_kT": 3.0,
+    "h": 0.04,
+    "kappa": 0.24224763664950272,
+    "kappa_eig": 0.24224763665006968,
+    "Delta": 10.479668182453748,
+    "eps": 0.023115964401916964,
+    "lambda3": 18.388959346739142,
+    "C1": 2.5010517187265275,
+    "K": 1.064547926992697,
+    "Pfast_norm": 2.0645479269915405,
+    "log10_C_reversible_bound": 6.27970068723184,
+    "kappa_Kramers": 0.2689446599113035,
+    "kappa_over_kappa_Kramers": 0.9007341388722672,
+    "guards": {
+     "lambda0_abs/kappa": 2.26075438329676e-12,
+     "kappa_eig_vs_dirichlet_rel": 2.340427964301528e-12,
+     "h1_backward_error": 2.3995147920571436e-16,
+     "G_residual": 3.439441844698062e-14,
+     "G_Pslow": 4.906400119806693e-15
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.49999999999999994,
+      "Gamma_plus": 0.12112381832475135,
+      "Gamma_minus": 0.12112381832475136,
+      "gamma_R": 0.22991972610260275,
+      "gamma_O": 0.22991972610260264,
+      "gamma_R_over_kappa": 0.9491102959046133,
+      "gamma_O_over_kappa": 0.9491102959046127,
+      "leak_over_spectral_R": 1.8982205918092265,
+      "leak_over_spectral_O": 1.8982205918092256,
+      "ell_R": 0.22991972610260275,
+      "ell_O": 0.22991972610260264,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.05624713746614943,
+      "delta_O": 0.05624713746614919,
+      "C1gammaR_over_Delta": 0.0548720738220363,
+      "C1gammaO_over_Delta": 0.05487207382203628,
+      "LemmaA_bound_R": 0.058057827202223744,
+      "LemmaA_bound_O": 0.058057827202223716,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.12689291013772142,
+      "identity10_correction_R": 0.10879590777785045,
+      "identity10_correction_O": 0.1087959077778507,
+      "identity10_residual_R_rel": 7.791114778112493e-15,
+      "identity10_residual_O_rel": 4.9267343449829e-15,
+      "qbar_O": 0.5267880278262951,
+      "qbar_R": 0.5267880278262967,
+      "flux_form_residual_rel": 7.905689995437677e-15,
+      "sector_contrast_Pi_r1": 0.49619092803172005,
+      "f": 0.015178251756081673,
+      "sum_ck2": 0.9999999999999991,
+      "kappa_TST": 4.452935889497096,
+      "kappa_TST_over_kappa": 18.38175162856119,
+      "kappa_TST_sum_rule_rel": 3.3908040694040576e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.26116521600505993,
+       "t=3/Delta": 0.2427575925102055,
+       "t=10/Delta": 0.24224763941753205
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.078091904702163,
+       "t=3/Delta": 1.0021051014893516,
+       "t=10/Delta": 1.0000000114264451
+      },
+      "tau_int": 4.065737425361034,
+      "tau_int_times_kappa": 0.9849152825311445,
+      "kappa_M_LE": 0.24595784119315106,
+      "kappa_M_LE_over_kappa": 1.015315751249274,
+      "e_M": 0.015084717468855624,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.014827391828804755,
+      "eq16_upper": 0.015178251756081673,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.24222463115813905,
+       0.24224763941753205
+      ],
+      "record_bracket_over_kappa": [
+       0.9999050331648975,
+       1.0000000114264451
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 2.3902272610754962e-14,
+       "gammaO_eig_vs_leak_rel": 2.341939841659831e-14,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 200,
+    "U0_over_kT": 3.0,
+    "h": 0.02,
+    "kappa": 0.24195658610024692,
+    "kappa_eig": 0.2419565860973948,
+    "Delta": 10.483462138568502,
+    "eps": 0.023079835926539213,
+    "lambda3": 18.427154727587173,
+    "C1": 2.5049887087498846,
+    "K": 1.0647173689708431,
+    "Pfast_norm": 2.0647173689705562,
+    "log10_C_reversible_bound": 6.582298566198385,
+    "kappa_Kramers": 0.2689446599113035,
+    "kappa_over_kappa_Kramers": 0.8996519439353914,
+    "guards": {
+     "lambda0_abs/kappa": 1.1425795783767961e-11,
+     "kappa_eig_vs_dirichlet_rel": 1.1787797309657531e-11,
+     "h1_backward_error": 2.537423922814625e-16,
+     "G_residual": 1.5100068439818055e-13,
+     "G_Pslow": 1.5650898170349742e-14
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.4999999999999997,
+      "Gamma_plus": 0.12097829305012339,
+      "Gamma_minus": 0.12097829305012352,
+      "gamma_R": 0.23563810842920185,
+      "gamma_O": 0.2356381084292001,
+      "gamma_R_over_kappa": 0.9738859033643862,
+      "gamma_O_over_kappa": 0.973885903364379,
+      "leak_over_spectral_R": 1.9477718067287715,
+      "leak_over_spectral_O": 1.947771806728759,
+      "ell_R": 0.23563810842920185,
+      "ell_O": 0.2356381084292001,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.057765952343990595,
+      "delta_O": 0.057765952343991345,
+      "C1gammaR_over_Delta": 0.05630494899149148,
+      "C1gammaO_over_Delta": 0.056304948991491056,
+      "LemmaA_bound_R": 0.05966434700629136,
+      "LemmaA_bound_O": 0.0596643470062909,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.13055018113343245,
+      "identity10_correction_R": 0.11465981537907935,
+      "identity10_correction_O": 0.11465981537907846,
+      "identity10_residual_R_rel": 8.374051942944164e-15,
+      "identity10_residual_O_rel": 1.4453843079602272e-14,
+      "qbar_O": 0.5134017304021538,
+      "qbar_R": 0.5134017304021591,
+      "flux_form_residual_rel": 9.17704322514429e-15,
+      "sector_contrast_Pi_r1": 0.49618561384769205,
+      "f": 0.01519934644235632,
+      "sum_ck2": 1.0000000000000036,
+      "kappa_TST": 8.889859629087686,
+      "kappa_TST_over_kappa": 36.74154844210134,
+      "kappa_TST_sum_rule_rel": 3.396911484518379e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.26080039739857197,
+       "t=3/Delta": 0.2424625645971791,
+       "t=10/Delta": 0.2419565887890473
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0778809603906285,
+       "t=3/Delta": 1.0020911953879301,
+       "t=10/Delta": 1.000000011112739
+      },
+      "tau_int": 4.070537538414397,
+      "tau_int_times_kappa": 0.9848933663876503,
+      "kappa_M_LE": 0.24566779953822304,
+      "kappa_M_LE_over_kappa": 1.0153383443608288,
+      "e_M": 0.015106633612349742,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.01484854802027611,
+      "eq16_upper": 0.01519934644235632,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.24193380954331026,
+       0.2419565887890473
+      ],
+      "record_bracket_over_kappa": [
+       0.9999058651086802,
+       1.000000011112739
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 1.7594141954980611e-12,
+       "gammaO_eig_vs_leak_rel": 3.1411968779234548e-12,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 400,
+    "U0_over_kT": 3.0,
+    "h": 0.01,
+    "kappa": 0.24188383282519246,
+    "kappa_eig": 0.2418838328207008,
+    "Delta": 10.48440340040521,
+    "eps": 0.02307082468954256,
+    "lambda3": 18.436696182980494,
+    "C1": 2.5062944153479267,
+    "K": 1.0647605847598374,
+    "Pfast_norm": 2.0647605847597346,
+    "log10_C_reversible_bound": 6.809916245915041,
+    "kappa_Kramers": 0.2689446599113035,
+    "kappa_over_kappa_Kramers": 0.8993814300122726,
+    "guards": {
+     "lambda0_abs/kappa": 1.8070414002047526e-11,
+     "kappa_eig_vs_dirichlet_rel": 1.856948020807863e-11,
+     "h1_backward_error": 3.4703489786499756e-16,
+     "G_residual": 6.48712826797883e-13,
+     "G_Pslow": 7.97017283400146e-14
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.12094191641259623,
+      "Gamma_minus": 0.12094191641259623,
+      "gamma_R": 0.2386839373893577,
+      "gamma_O": 0.23868393738939192,
+      "gamma_R_over_kappa": 0.9867709412470436,
+      "gamma_O_over_kappa": 0.986770941247185,
+      "leak_over_spectral_R": 1.9735418824940871,
+      "leak_over_spectral_O": 1.97354188249437,
+      "ell_R": 0.2386839373893577,
+      "ell_O": 0.23868393738939192,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.05855020821944515,
+      "delta_O": 0.05855020821942218,
+      "C1gammaR_over_Delta": 0.0570573447497338,
+      "C1gammaO_over_Delta": 0.05705734474974198,
+      "LemmaA_bound_R": 0.06050987770257379,
+      "LemmaA_bound_O": 0.06050987770258298,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.13243819157607953,
+      "identity10_correction_R": 0.11774202097676309,
+      "identity10_correction_O": 0.11774202097679141,
+      "identity10_residual_R_rel": 1.3425462583005516e-14,
+      "identity10_residual_O_rel": 3.534224338090341e-14,
+      "qbar_O": 0.5067018293452095,
+      "qbar_R": 0.5067018293452092,
+      "flux_form_residual_rel": 1.0889541872882252e-13,
+      "sector_contrast_Pi_r1": 0.49618428254110497,
+      "f": 0.015204631036675464,
+      "sum_ck2": 1.0000000000000018,
+      "kappa_TST": 17.77172068426547,
+      "kappa_TST_over_kappa": 73.47213113291848,
+      "kappa_TST_sum_rule_rel": 7.196697197140548e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.26070925836076037,
+       "t=3/Delta": 0.24238881995761097,
+       "t=10/Delta": 0.2418838354945284
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0778283745370154,
+       "t=3/Delta": 1.0020877258579883,
+       "t=10/Delta": 1.0000000110356113
+      },
+      "tau_int": 4.071739167332145,
+      "tau_int_times_kappa": 0.9848878760587568,
+      "kappa_M_LE": 0.24559529942955868,
+      "kappa_M_LE_over_kappa": 1.0153440044380662,
+      "e_M": 0.015112123941243175,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.014853847659559147,
+      "eq16_upper": 0.015204631036675464,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.24186111351739042,
+       0.2418838354945284
+      ],
+      "record_bracket_over_kappa": [
+       0.9999060734752849,
+       1.0000000110356113
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 1.4415962576721493e-12,
+       "gammaO_eig_vs_leak_rel": 6.474100996178731e-12,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 800,
+    "U0_over_kT": 3.0,
+    "h": 0.005,
+    "kappa": 0.24186564509614397,
+    "kappa_eig": 0.24186564510308237,
+    "Delta": 10.484638265379257,
+    "eps": 0.023068573180516406,
+    "lambda3": 18.43908108667375,
+    "C1": 2.5064930885898464,
+    "K": 1.0647744769344147,
+    "Pfast_norm": 2.0647744769343706,
+    "log10_C_reversible_bound": 6.9992495970374495,
+    "kappa_Kramers": 0.2689446599113035,
+    "kappa_over_kappa_Kramers": 0.8993138037241935,
+    "guards": {
+     "lambda0_abs/kappa": 2.5282784049898155e-11,
+     "kappa_eig_vs_dirichlet_rel": 2.8686977436535343e-11,
+     "h1_backward_error": 1.0427508929095692e-15,
+     "G_residual": 2.3375402205169096e-12,
+     "G_Pslow": 1.6387929643110138e-13
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5000000000000001,
+      "Gamma_plus": 0.12093282254807201,
+      "Gamma_minus": 0.12093282254807196,
+      "gamma_R": 0.24025527081747833,
+      "gamma_O": 0.24025527081761006,
+      "gamma_R_over_kappa": 0.9933418643312261,
+      "gamma_O_over_kappa": 0.9933418643317707,
+      "leak_over_spectral_R": 1.9866837286624526,
+      "leak_over_spectral_O": 1.986683728663541,
+      "ell_R": 0.24025527081747833,
+      "ell_O": 0.24025527081761006,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.05895165229547723,
+      "delta_O": 0.058951652295464264,
+      "C1gammaR_over_Delta": 0.05743623771835567,
+      "C1gammaO_over_Delta": 0.057436237718387156,
+      "LemmaA_bound_R": 0.06093618279926334,
+      "LemmaA_bound_O": 0.06093618279929878,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.13340486679658953,
+      "identity10_correction_R": 0.1193224482693733,
+      "identity10_correction_O": 0.11932244826955864,
+      "identity10_residual_R_rel": 2.734639583300547e-13,
+      "identity10_residual_O_rel": 1.7029815953075996e-13,
+      "qbar_O": 0.5033510351777248,
+      "qbar_R": 0.5033510351774786,
+      "flux_form_residual_rel": 2.9308726377463676e-13,
+      "sector_contrast_Pi_r1": 0.49618394954194783,
+      "f": 0.015205952867814676,
+      "sum_ck2": 0.9999999999999978,
+      "kappa_TST": 35.539443018763585,
+      "kappa_TST_over_kappa": 146.93878084519324,
+      "kappa_TST_sum_rule_rel": 1.259563700231666e-14,
+      "kappa_eff": {
+       "t=1/Delta": 0.26068647768047293,
+       "t=3/Delta": 0.24237038457375756,
+       "t=10/Delta": 0.24186564776063502
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0778152373680334,
+       "t=3/Delta": 1.0020868589146381,
+       "t=10/Delta": 1.0000000110164098
+      },
+      "tau_int": 4.07203967466824,
+      "tau_int_times_kappa": 0.984886502770726,
+      "kappa_M_LE": 0.2455771750508479,
+      "kappa_M_LE_over_kappa": 1.0153454201948713,
+      "e_M": 0.01511349722927397,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.01485517323130401,
+      "eq16_upper": 0.015205952867814676,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.2418429401016136,
+       0.24186564776063502
+      ],
+      "record_bracket_over_kappa": [
+       0.9999061255908365,
+       1.0000000110164098
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 1.996751800140702e-11,
+       "gammaO_eig_vs_leak_rel": 7.2119013791470344e-12,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 1600,
+    "U0_over_kT": 3.0,
+    "h": 0.0025,
+    "kappa": 0.24186109820081042,
+    "kappa_eig": 0.24186109819830182,
+    "Delta": 10.484696953476327,
+    "eps": 0.023068010384469765,
+    "lambda3": 18.439677283857915,
+    "C1": 2.5065715932621866,
+    "K": 1.0647772967774654,
+    "Pfast_norm": 2.064777296777446,
+    "log10_C_reversible_bound": 7.1692407378550005,
+    "kappa_Kramers": 0.2689446599113035,
+    "kappa_over_kappa_Kramers": 0.8992968972894829,
+    "guards": {
+     "lambda0_abs/kappa": 1.4509979685998612e-11,
+     "kappa_eig_vs_dirichlet_rel": 1.0372087342499989e-11,
+     "h1_backward_error": 1.0838883154942719e-15,
+     "G_residual": 1.0194889096362614e-11,
+     "G_Pslow": 5.012888691661317e-13
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.5000000000000004,
+      "Gamma_plus": 0.12093054910040532,
+      "Gamma_minus": 0.1209305491004051,
+      "gamma_R": 0.24105327103220106,
+      "gamma_O": 0.24105327103261953,
+      "gamma_R_over_kappa": 0.9966599541033315,
+      "gamma_O_over_kappa": 0.9966599541050617,
+      "leak_over_spectral_R": 1.9933199082066648,
+      "leak_over_spectral_O": 1.9933199082101216,
+      "ell_R": 0.24105327103220106,
+      "ell_O": 0.24105327103261953,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.05915357676140805,
+      "delta_O": 0.05915357676102327,
+      "C1gammaR_over_Delta": 0.05762849267969642,
+      "C1gammaO_over_Delta": 0.057628492679796466,
+      "LemmaA_bound_R": 0.06115262636024183,
+      "LemmaA_bound_O": 0.06115262636035448,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.13389089654381928,
+      "identity10_correction_R": 0.12012272193181345,
+      "identity10_correction_O": 0.12012272193221787,
+      "identity10_residual_R_rel": 1.4459549524850077e-13,
+      "identity10_residual_O_rel": 3.029619900444773e-14,
+      "qbar_O": 0.5016755326514154,
+      "qbar_R": 0.5016755326516225,
+      "flux_form_residual_rel": 1.605124755587918e-12,
+      "sector_contrast_Pi_r1": 0.4961838662813759,
+      "f": 0.015206283368262685,
+      "sum_ck2": 1.0000000000000182,
+      "kappa_TST": 71.07688697977828,
+      "kappa_TST_over_kappa": 293.87482116187675,
+      "kappa_TST_sum_rule_rel": 5.598218336980089e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.2606807827650226,
+       "t=3/Delta": 0.242365775776372,
+       "t=10/Delta": 0.24186110086409157
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0778119536552617,
+       "t=3/Delta": 1.002086642206274,
+       "t=10/Delta": 1.0000000110116143
+      },
+      "tau_int": 4.072114807759941,
+      "tau_int_times_kappa": 0.9848861594046012,
+      "kappa_M_LE": 0.24557264399676818,
+      "kappa_M_LE_over_kappa": 1.0153457741801708,
+      "e_M": 0.015113840595398728,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.014855504665614411,
+      "eq16_upper": 0.015206283368262685,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.24183839678465982,
+       0.24186110086409157
+      ],
+      "record_bracket_over_kappa": [
+       0.999906138621219,
+       1.0000000110116143
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 6.862862994285353e-12,
+       "gammaO_eig_vs_leak_rel": 5.041877838250514e-12,
+       "QSD_positive": true
+      }
+     }
+    ]
+   }
+  ],
+  "U0=6kT": [
+   {
+    "N": 100,
+    "U0_over_kT": 6.0,
+    "h": 0.04,
+    "kappa": 0.024947857068967905,
+    "kappa_eig": 0.0249478570691364,
+    "Delta": 20.06915079712775,
+    "eps": 0.0012430948036196122,
+    "lambda3": 31.17016002633644,
+    "C1": 3.6161590560133665,
+    "K": 1.0048648653117667,
+    "Pfast_norm": 2.0048648653117667,
+    "log10_C_reversible_bound": 11.749379821261927,
+    "kappa_Kramers": 0.026779932340351968,
+    "kappa_over_kappa_Kramers": 0.9315877557829564,
+    "guards": {
+     "lambda0_abs/kappa": 6.845270597673313e-12,
+     "kappa_eig_vs_dirichlet_rel": 6.7538342373787645e-12,
+     "h1_backward_error": 1.2038533412269575e-16,
+     "G_residual": 1.9862228216194718e-14,
+     "G_Pslow": 1.3501339664871746e-15
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.49999999999999983,
+      "Gamma_plus": 0.012473928534483949,
+      "Gamma_minus": 0.012473928534483958,
+      "gamma_R": 0.02319888629420341,
+      "gamma_O": 0.023198886294203226,
+      "gamma_R_over_kappa": 0.9298949496973028,
+      "gamma_O_over_kappa": 0.9298949496972955,
+      "leak_over_spectral_R": 1.859789899394605,
+      "leak_over_spectral_O": 1.8597898993945914,
+      "ell_R": 0.02319888629420341,
+      "ell_O": 0.023198886294203226,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.004186520420245431,
+      "delta_O": 0.004186520420245455,
+      "C1gammaR_over_Delta": 0.004180090309262826,
+      "C1gammaO_over_Delta": 0.0041800903092627925,
+      "LemmaA_bound_R": 0.004197636810215011,
+      "LemmaA_bound_O": 0.004197636810214977,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.008449147083227408,
+      "identity10_correction_R": 0.010724957759719381,
+      "identity10_correction_O": 0.010724957759719201,
+      "identity10_residual_R_rel": 5.701785313137635e-15,
+      "identity10_residual_O_rel": 6.1189891165379536e-15,
+      "qbar_O": 0.5376930376837328,
+      "qbar_R": 0.5376930376837359,
+      "flux_form_residual_rel": 1.5297472791344874e-15,
+      "sector_contrast_Pi_r1": 0.4998007911387766,
+      "f": 0.0007966767082121518,
+      "sum_ck2": 1.0,
+      "kappa_TST": 0.3306709040205381,
+      "kappa_TST_over_kappa": 13.254481260911682,
+      "kappa_TST_sum_rule_rel": 2.0144917701429217e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.026729099330795904,
+       "t=3/Delta": 0.024999718164932204,
+       "t=10/Delta": 0.024947858007383836
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0713986077803712,
+       "t=3/Delta": 1.0020787795849933,
+       "t=10/Delta": 1.0000000376150917
+      },
+      "tau_int": 40.05167987268405,
+      "tau_int_times_kappa": 0.9992035848357803,
+      "kappa_M_LE": 0.024967741757119598,
+      "kappa_M_LE_over_kappa": 1.0007970499468841,
+      "e_M": 0.0007964151642197671,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.0007956863635360085,
+      "eq16_upper": 0.0007966767082121518,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.024947850538805046,
+       0.024947858007383836
+      ],
+      "record_bracket_over_kappa": [
+       0.9999997382475441,
+       1.0000000376150917
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 1.939648548732106e-11,
+       "gammaO_eig_vs_leak_rel": 1.9404411759562115e-11,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 200,
+    "U0_over_kT": 6.0,
+    "h": 0.02,
+    "kappa": 0.02487178176972928,
+    "kappa_eig": 0.024871781770298192,
+    "Delta": 20.0396821360645,
+    "eps": 0.001241126560833451,
+    "lambda3": 31.22282157020661,
+    "C1": 3.6222519423853776,
+    "K": 1.0048951427063153,
+    "Pfast_norm": 2.004895142706317,
+    "log10_C_reversible_bound": 12.204060581363029,
+    "kappa_Kramers": 0.026779932340351968,
+    "kappa_over_kappa_Kramers": 0.9287469980740956,
+    "guards": {
+     "lambda0_abs/kappa": 2.2567153883968016e-11,
+     "kappa_eig_vs_dirichlet_rel": 2.2873832584839463e-11,
+     "h1_backward_error": 1.113662065979417e-16,
+     "G_residual": 1.0142580378355155e-13,
+     "G_Pslow": 8.094404620296825e-15
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.01243589088486464,
+      "Gamma_minus": 0.01243589088486464,
+      "gamma_R": 0.023967844804905603,
+      "gamma_O": 0.023967844804905845,
+      "gamma_R_over_kappa": 0.9636561235060436,
+      "gamma_O_over_kappa": 0.9636561235060533,
+      "leak_over_spectral_R": 1.9273122470120871,
+      "leak_over_spectral_O": 1.9273122470121067,
+      "ell_R": 0.023967844804905603,
+      "ell_O": 0.023967844804905845,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.004339181267884061,
+      "delta_O": 0.0043391812678830605,
+      "C1gammaR_over_Delta": 0.004332282907976818,
+      "C1gammaO_over_Delta": 0.004332282907976862,
+      "LemmaA_bound_R": 0.00435113324817823,
+      "LemmaA_bound_O": 0.004351133248178274,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.008758850599286466,
+      "identity10_correction_R": 0.011531953920040907,
+      "identity10_correction_O": 0.011531953920041329,
+      "identity10_residual_R_rel": 4.463785646335867e-15,
+      "identity10_residual_O_rel": 9.904024402807706e-15,
+      "qbar_O": 0.5188567363911099,
+      "qbar_R": 0.5188567363911106,
+      "flux_form_residual_rel": 5.858718660815826e-15,
+      "sector_contrast_Pi_r1": 0.4998000237384075,
+      "f": 0.0007997450843492127,
+      "sum_ck2": 0.9999999999999998,
+      "kappa_TST": 0.6589658509580739,
+      "kappa_TST_over_kappa": 26.494517242833084,
+      "kappa_TST_sum_rule_rel": 4.211989980250863e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.02663822860251245,
+       "t=3/Delta": 0.024923121970939544,
+       "t=10/Delta": 0.024871782669611178
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0710221265664635,
+       "t=3/Delta": 1.0020641947442925,
+       "t=10/Delta": 1.0000000361808377
+      },
+      "tau_int": 40.17406240200487,
+      "tau_int_times_kappa": 0.9992005128661512,
+      "kappa_M_LE": 0.02489168234950756,
+      "kappa_M_LE_over_kappa": 1.0008001268249507,
+      "e_M": 0.0007994871338487259,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.0007987524994831309,
+      "eq16_upper": 0.0007997450843492127,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.02487177534890736,
+       0.024871782669611178
+      ],
+      "record_bracket_over_kappa": [
+       0.9999997418431065,
+       1.0000000361808377
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 3.417184188735035e-11,
+       "gammaO_eig_vs_leak_rel": 3.4161709091155206e-11,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 400,
+    "U0_over_kT": 6.0,
+    "h": 0.01,
+    "kappa": 0.02485279228271543,
+    "kappa_eig": 0.02485279228249048,
+    "Delta": 20.03228599333492,
+    "eps": 0.0012406368544750396,
+    "lambda3": 31.23580161904461,
+    "C1": 3.6241473891625144,
+    "K": 1.0049059016883017,
+    "Pfast_norm": 2.0049059016883053,
+    "log10_C_reversible_bound": 12.508780942964352,
+    "kappa_Kramers": 0.026779932340351968,
+    "kappa_over_kappa_Kramers": 0.9280379041610675,
+    "guards": {
+     "lambda0_abs/kappa": 9.919901789284169e-12,
+     "kappa_eig_vs_dirichlet_rel": 9.05123776293995e-12,
+     "h1_backward_error": 2.348951610917358e-16,
+     "G_residual": 4.081844591852318e-13,
+     "G_Pslow": 3.2877244172143944e-14
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5000000000000002,
+      "Gamma_plus": 0.01242639614135772,
+      "Gamma_minus": 0.01242639614135771,
+      "gamma_R": 0.024392755421146727,
+      "gamma_O": 0.024392755421149624,
+      "gamma_R_over_kappa": 0.981489530176911,
+      "gamma_O_over_kappa": 0.9814895301770276,
+      "leak_over_spectral_R": 1.9629790603538229,
+      "leak_over_spectral_O": 1.9629790603540545,
+      "ell_R": 0.024392755421146727,
+      "ell_O": 0.024392755421149624,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.004420133705968653,
+      "delta_O": 0.00442013370595418,
+      "C1gammaR_over_Delta": 0.004413023101978567,
+      "C1gammaO_over_Delta": 0.004413023101979092,
+      "LemmaA_bound_R": 0.004432584198447783,
+      "LemmaA_bound_O": 0.004432584198448312,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.00892307809299842,
+      "identity10_correction_R": 0.011966359279789306,
+      "identity10_correction_O": 0.011966359279791566,
+      "identity10_residual_R_rel": 2.31735809591442e-14,
+      "identity10_residual_O_rel": 2.722197763272961e-14,
+      "qbar_O": 0.509429644772505,
+      "qbar_R": 0.5094296447725304,
+      "flux_form_residual_rel": 1.1293630720450387e-13,
+      "sector_contrast_Pi_r1": 0.49979983166060915,
+      "f": 0.0008005130881070244,
+      "sum_ck2": 1.0000000000000004,
+      "kappa_TST": 1.3167461710536432,
+      "kappa_TST_over_kappa": 52.981820154245256,
+      "kappa_TST_sum_rule_rel": 8.262933191307745e-15,
+      "kappa_eff": {
+       "t=1/Delta": 0.026615575217006224,
+       "t=3/Delta": 0.02490400285176582,
+       "t=10/Delta": 0.02485279317322517
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.07092896903648,
+       "t=3/Delta": 1.002060555951534,
+       "t=10/Delta": 1.0000000358313759
+      },
+      "tau_int": 40.204727605324436,
+      "tau_int_times_kappa": 0.9991997439582831,
+      "kappa_M_LE": 0.02487269680861031,
+      "kappa_M_LE_over_kappa": 1.0008008969643514,
+      "e_M": 0.000800256041716812,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.0007995199420674291,
+      "eq16_upper": 0.0008005130881070244,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0248527858892785,
+       0.02485279317322517
+      ],
+      "record_bracket_over_kappa": [
+       0.9999997427477422,
+       1.0000000358313759
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 5.0538542203407214e-11,
+       "gammaO_eig_vs_leak_rel": 3.454177502797398e-11,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 800,
+    "U0_over_kT": 6.0,
+    "h": 0.005,
+    "kappa": 0.02484804674357411,
+    "kappa_eig": 0.024848046738248943,
+    "Delta": 20.03043517110788,
+    "eps": 0.0012405145735133708,
+    "lambda3": 31.239035136024665,
+    "C1": 3.624806516437213,
+    "K": 1.0049089293996138,
+    "Pfast_norm": 2.0049089293996136,
+    "log10_C_reversible_bound": 12.736932647377177,
+    "kappa_Kramers": 0.026779932340351968,
+    "kappa_over_kappa_Kramers": 0.9278606991151022,
+    "guards": {
+     "lambda0_abs/kappa": 2.148574268469773e-10,
+     "kappa_eig_vs_dirichlet_rel": 2.1430929542809763e-10,
+     "h1_backward_error": 7.877681982820719e-16,
+     "G_residual": 1.681279361423235e-12,
+     "G_Pslow": 1.298460628172719e-13
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.4999999999999998,
+      "Gamma_plus": 0.01242402337178705,
+      "Gamma_minus": 0.01242402337178706,
+      "gamma_R": 0.024615917789700393,
+      "gamma_O": 0.02461591778970179,
+      "gamma_R_over_kappa": 0.9906580603188156,
+      "gamma_O_over_kappa": 0.9906580603188719,
+      "leak_over_spectral_R": 1.9813161206376306,
+      "leak_over_spectral_O": 1.9813161206377448,
+      "ell_R": 0.024615917789700393,
+      "ell_O": 0.02461591778970179,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.004461885015449625,
+      "delta_O": 0.004461885015440764,
+      "C1gammaR_over_Delta": 0.0044546181073934965,
+      "C1gammaO_over_Delta": 0.004454618107393749,
+      "LemmaA_bound_R": 0.004474550521167536,
+      "LemmaA_bound_O": 0.004474550521167791,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.009007767812183152,
+      "identity10_correction_R": 0.012191894417914554,
+      "identity10_correction_O": 0.01219189441791389,
+      "identity10_residual_R_rel": 9.829708867587307e-14,
+      "identity10_residual_O_rel": 6.855663428956494e-14,
+      "qbar_O": 0.5047149819391038,
+      "qbar_R": 0.5047149819391764,
+      "flux_form_residual_rel": 1.9519791188760039e-13,
+      "sector_contrast_Pi_r1": 0.4997997836268274,
+      "f": 0.0008007051463057024,
+      "sum_ck2": 0.9999999999999973,
+      "kappa_TST": 2.632899882241875,
+      "kappa_TST_over_kappa": 105.9600341794577,
+      "kappa_TST_sum_rule_rel": 1.922829282813432e-14,
+      "kappa_eff": {
+       "t=1/Delta": 0.02660991585284882,
+       "t=3/Delta": 0.02489922494156903,
+       "t=10/Delta": 0.02484804763175682
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0709057386866976,
+       "t=3/Delta": 1.0020596467208496,
+       "t=10/Delta": 1.0000000357445684
+      },
+      "tau_int": 40.21239826152925,
+      "tau_int_times_kappa": 0.9991995516736971,
+      "kappa_M_LE": 0.024867952254334674,
+      "kappa_M_LE_over_kappa": 1.000801089557098,
+      "e_M": 0.0008004483263029127,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.0007997118599026231,
+      "eq16_upper": 0.0008007051463057024,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.024848040356986543,
+       0.02484804763175682
+      ],
+      "record_bracket_over_kappa": [
+       0.9999997429742614,
+       1.0000000357445684
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 6.758523838358976e-11,
+       "gammaO_eig_vs_leak_rel": 6.286180793121967e-11,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 1600,
+    "U0_over_kT": 6.0,
+    "h": 0.0025,
+    "kappa": 0.024846860473311395,
+    "kappa_eig": 0.02484686048240429,
+    "Delta": 20.029972354254213,
+    "eps": 0.0012404840123523243,
+    "lambda3": 31.239842798193358,
+    "C1": 3.624904214687151,
+    "K": 1.0049097623219003,
+    "Pfast_norm": 2.0049097623219003,
+    "log10_C_reversible_bound": 12.92639993118029,
+    "kappa_Kramers": 0.026779932340351968,
+    "kappa_over_kappa_Kramers": 0.9278164021300449,
+    "guards": {
+     "lambda0_abs/kappa": 3.55239294416795e-10,
+     "kappa_eig_vs_dirichlet_rel": 3.659574260861093e-10,
+     "h1_backward_error": 7.938707529669212e-16,
+     "G_residual": 7.098617401526163e-12,
+     "G_Pslow": 1.7116205606731204e-12
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.4999999999999998,
+      "Gamma_plus": 0.012423430236655693,
+      "Gamma_minus": 0.012423430236655703,
+      "gamma_R": 0.024730256336246682,
+      "gamma_O": 0.024730256336268006,
+      "gamma_R_over_kappa": 0.9953070877026914,
+      "gamma_O_over_kappa": 0.9953070877035496,
+      "leak_over_spectral_R": 1.990614175405382,
+      "leak_over_spectral_O": 1.9906141754071,
+      "ell_R": 0.024730256336246682,
+      "ell_O": 0.024730256336268006,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.004482868613080783,
+      "delta_O": 0.004482868613010246,
+      "C1gammaR_over_Delta": 0.004475533407539345,
+      "C1gammaO_over_Delta": 0.0044755334075432035,
+      "LemmaA_bound_R": 0.004495653856563126,
+      "LemmaA_bound_O": 0.00449565385656702,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.009050328297646229,
+      "identity10_correction_R": 0.01230682609959129,
+      "identity10_correction_O": 0.012306826099611957,
+      "identity10_residual_R_rel": 2.499434506290084e-14,
+      "identity10_residual_O_rel": 2.862480859159037e-14,
+      "qbar_O": 0.5023575109130964,
+      "qbar_R": 0.5023575109130618,
+      "flux_form_residual_rel": 7.982830766737666e-13,
+      "sector_contrast_Pi_r1": 0.4997997716174848,
+      "f": 0.0008007531644406152,
+      "sum_ck2": 0.9999999999999929,
+      "kappa_TST": 5.265503572734471,
+      "kappa_TST_over_kappa": 211.91826542392644,
+      "kappa_TST_sum_rule_rel": 1.1807510624614668e-14,
+      "kappa_eff": {
+       "t=1/Delta": 0.02660850126012566,
+       "t=3/Delta": 0.024898030580853204,
+       "t=10/Delta": 0.024846861360913335
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.070899934770692,
+       "t=3/Delta": 1.002059419442419,
+       "t=10/Delta": 1.000000035722901
+      },
+      "tau_int": 40.21431619790384,
+      "tau_int_times_kappa": 0.9991995035989432,
+      "kappa_M_LE": 0.02486676623018458,
+      "kappa_M_LE_over_kappa": 1.0008011377089097,
+      "e_M": 0.0008004964010569103,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 0.0007997598429422861,
+      "eq16_upper": 0.0008007531644406152,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.024846854088436357,
+       0.024846861360913335
+      ],
+      "record_bracket_over_kappa": [
+       0.9999997430309135,
+       1.000000035722901
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 7.333860647573908e-10,
+       "gammaO_eig_vs_leak_rel": 7.37670008711253e-10,
+       "QSD_positive": true
+      }
+     }
+    ]
+   }
+  ],
+  "U0=10kT": [
+   {
+    "N": 100,
+    "U0_over_kT": 10.0,
+    "h": 0.04,
+    "kappa": 0.0007893420724664568,
+    "kappa_eig": 0.0007893420725369527,
+    "Delta": 36.39124358475468,
+    "eps": 2.1690439641835555e-05,
+    "lambda3": 58.15117762173218,
+    "C1": 4.756848309257087,
+    "K": 1.000111961926953,
+    "Pfast_norm": 2.000111961926953,
+    "log10_C_reversible_bound": 19.097785928416588,
+    "kappa_Kramers": 0.0008174859503510345,
+    "kappa_over_kappa_Kramers": 0.9655726463892224,
+    "guards": {
+     "lambda0_abs/kappa": 8.937848116733196e-11,
+     "kappa_eig_vs_dirichlet_rel": 8.930970730712661e-11,
+     "h1_backward_error": 1.80638300370541e-16,
+     "G_residual": 1.3887825268253773e-14,
+     "G_Pslow": 1.6792403380350467e-15
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.0003946710362332284,
+      "Gamma_minus": 0.0003946710362332284,
+      "gamma_R": 0.0007184008135898493,
+      "gamma_O": 0.0007184008135898509,
+      "gamma_R_over_kappa": 0.9101260893709398,
+      "gamma_O_over_kappa": 0.9101260893709417,
+      "leak_over_spectral_R": 1.8202521787418795,
+      "leak_over_spectral_O": 1.8202521787418835,
+      "ell_R": 0.0007184008135898493,
+      "ell_O": 0.0007184008135898509,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 9.390801290900879e-05,
+      "delta_O": 9.390801290882053e-05,
+      "C1gammaR_over_Delta": 9.390510900060046e-05,
+      "C1gammaO_over_Delta": 9.390510900060065e-05,
+      "LemmaA_bound_R": 9.39139279982458e-05,
+      "LemmaA_bound_O": 9.391392799824602e-05,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.00018785469512331546,
+      "identity10_correction_R": 0.00032372977735662035,
+      "identity10_correction_O": 0.00032372977735662317,
+      "identity10_residual_R_rel": 1.2361965607482806e-15,
+      "identity10_residual_O_rel": 1.785617254414183e-15,
+      "qbar_O": 0.5493743646857985,
+      "qbar_R": 0.5493743646857999,
+      "flux_form_residual_rel": 6.730403497407305e-15,
+      "sector_contrast_Pi_r1": 0.4999964179316888,
+      "f": 1.4328221920156814e-05,
+      "sum_ck2": 0.9999999999999999,
+      "kappa_TST": 0.007993325763491743,
+      "kappa_TST_over_kappa": 10.12656748235274,
+      "kappa_TST_sum_rule_rel": 4.340429821839324e-16,
+      "kappa_eff": {
+       "t=1/Delta": 0.0008479800488360434,
+       "t=3/Delta": 0.0007906898051294237,
+       "t=10/Delta": 0.0007893420851637652
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0742871543466073,
+       "t=3/Delta": 1.001707412679468,
+       "t=10/Delta": 1.000000016085939
+      },
+      "tau_int": 1266.8597136032702,
+      "tau_int_times_kappa": 0.9999856718598672,
+      "kappa_M_LE": 0.0007893533824323346,
+      "kappa_M_LE_over_kappa": 1.0000143283454312,
+      "e_M": 1.4328140132801175e-05,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 1.432791113472408e-05,
+      "eq16_upper": 1.4328221920156814e-05,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0007893420724018977,
+       0.0007893420851637652
+      ],
+      "record_bracket_over_kappa": [
+       0.9999999999182114,
+       1.000000016085939
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 2.5003287105452535e-09,
+       "gammaO_eig_vs_leak_rel": 2.500326446762652e-09,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 200,
+    "U0_over_kT": 10.0,
+    "h": 0.02,
+    "kappa": 0.0007850100482022194,
+    "kappa_eig": 0.000785010048153154,
+    "Delta": 36.22505987968521,
+    "eps": 2.1670358884415486e-05,
+    "lambda3": 58.176451145024224,
+    "C1": 4.771793490370183,
+    "K": 1.0001133363431765,
+    "Pfast_norm": 2.000113336343176,
+    "log10_C_reversible_bound": 19.755243863363763,
+    "kappa_Kramers": 0.0008174859503510345,
+    "kappa_over_kappa_Kramers": 0.9602734430666733,
+    "guards": {
+     "lambda0_abs/kappa": 6.138534777024302e-11,
+     "kappa_eig_vs_dirichlet_rel": 6.250283367424836e-11,
+     "h1_backward_error": 1.4507729638901645e-16,
+     "G_residual": 6.387799024109632e-14,
+     "G_Pslow": 4.9353084960876944e-15
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.0003925050241011097,
+      "Gamma_minus": 0.0003925050241011097,
+      "gamma_R": 0.0007480568969383733,
+      "gamma_O": 0.0007480568969383643,
+      "gamma_R_over_kappa": 0.9529265245094966,
+      "gamma_O_over_kappa": 0.9529265245094851,
+      "leak_over_spectral_R": 1.905853049018993,
+      "leak_over_spectral_O": 1.9058530490189702,
+      "ell_R": 0.0007480568969383733,
+      "ell_O": 0.0007480568969383643,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 9.854196641143057e-05,
+      "delta_O": 9.854196641247132e-05,
+      "C1gammaR_over_Delta": 9.853877517643092e-05,
+      "C1gammaO_over_Delta": 9.853877517642973e-05,
+      "LemmaA_bound_R": 9.854848602353916e-05,
+      "LemmaA_bound_O": 9.854848602353798e-05,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.000197125694750779,
+      "identity10_correction_R": 0.00035555187283726233,
+      "identity10_correction_O": 0.0003555518728372597,
+      "identity10_residual_R_rel": 3.1766026465871297e-15,
+      "identity10_residual_O_rel": 1.298263690344305e-14,
+      "qbar_O": 0.5246994087633505,
+      "qbar_R": 0.5246994087633435,
+      "flux_form_residual_rel": 1.3258863220537583e-14,
+      "sector_contrast_Pi_r1": 0.4999963909415424,
+      "f": 1.4436181729360342e-05,
+      "sum_ck2": 1.0000000000000002,
+      "kappa_TST": 0.015891042639437962,
+      "kappa_TST_over_kappa": 20.24310730267801,
+      "kappa_TST_sum_rule_rel": 1.2160825416465635e-13,
+      "kappa_eff": {
+       "t=1/Delta": 0.0008426443400762813,
+       "t=3/Delta": 0.000786336144444123,
+       "t=10/Delta": 0.0007850100603637507
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0734185403181173,
+       "t=3/Delta": 1.0016892729525444,
+       "t=10/Delta": 1.0000000154921982
+      },
+      "tau_int": 1273.850654763413,
+      "tau_int_times_kappa": 0.9999855638982557,
+      "kappa_M_LE": 0.0007850213808507448,
+      "kappa_M_LE_over_kappa": 1.0000144363101484,
+      "e_M": 1.4436101744328908e-05,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 1.4435868892121345e-05,
+      "eq16_upper": 1.4436181729360342e-05,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0007850100481394294,
+       0.0007850100603637507
+      ],
+      "record_bracket_over_kappa": [
+       0.9999999999200139,
+       1.0000000154921982
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 2.100253661269141e-09,
+       "gammaO_eig_vs_leak_rel": 1.8063475038839694e-09,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 400,
+    "U0_over_kT": 10.0,
+    "h": 0.01,
+    "kappa": 0.0007839304737287903,
+    "kappa_eig": 0.0007839304733806686,
+    "Delta": 36.183555648941834,
+    "eps": 2.166537974693805e-05,
+    "lambda3": 58.18009133944668,
+    "C1": 4.77556098872896,
+    "K": 1.000113905714518,
+    "Pfast_norm": 2.0001139057145183,
+    "log10_C_reversible_bound": 20.162767800811306,
+    "kappa_Kramers": 0.0008174859503510345,
+    "kappa_over_kappa_Kramers": 0.9589528399750048,
+    "guards": {
+     "lambda0_abs/kappa": 4.456196497842066e-10,
+     "kappa_eig_vs_dirichlet_rel": 4.440721680558732e-10,
+     "h1_backward_error": 2.220531790940048e-16,
+     "G_residual": 2.6624364191297617e-13,
+     "G_Pslow": 3.778284934509136e-14
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5000000000000001,
+      "Gamma_plus": 0.00039196523686439526,
+      "Gamma_minus": 0.00039196523686439505,
+      "gamma_R": 0.0007650322845373548,
+      "gamma_O": 0.000765032284537356,
+      "gamma_R_over_kappa": 0.9758930290060729,
+      "gamma_O_over_kappa": 0.9758930290060744,
+      "leak_over_spectral_R": 1.9517860580121464,
+      "leak_over_spectral_O": 1.9517860580121484,
+      "ell_R": 0.0007650322845373548,
+      "ell_O": 0.000765032284537356,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.00010097347942016592,
+      "delta_O": 0.00010097347941998865,
+      "C1gammaR_over_Delta": 0.00010097013042612986,
+      "C1gammaO_over_Delta": 0.00010097013042613002,
+      "LemmaA_bound_R": 0.00010098032642285925,
+      "LemmaA_bound_O": 0.0001009803264228594,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.00020199035742217154,
+      "identity10_correction_R": 0.0003730670476729665,
+      "identity10_correction_O": 0.00037306704767295785,
+      "identity10_residual_R_rel": 1.7149616438397828e-14,
+      "identity10_residual_O_rel": 7.468381352205502e-15,
+      "qbar_O": 0.5123512320879383,
+      "qbar_R": 0.5123512320879559,
+      "flux_form_residual_rel": 2.157532390637146e-14,
+      "sector_contrast_Pi_r1": 0.49999638418702125,
+      "f": 1.4463199618397482e-05,
+      "sum_ck2": 1.0000000000000002,
+      "kappa_TST": 0.0317344508630375,
+      "kappa_TST_over_kappa": 40.481205829506244,
+      "kappa_TST_sum_rule_rel": 1.5305844596770643e-14,
+      "kappa_eff": {
+       "t=1/Delta": 0.0008413192394354316,
+       "t=3/Delta": 0.0007852512505721785,
+       "t=10/Delta": 0.0007839304857613093
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0732064483138024,
+       "t=3/Delta": 1.0016848137528138,
+       "t=10/Delta": 1.0000000153489619
+      },
+      "tau_int": 1275.6048787380935,
+      "tau_int_times_kappa": 0.9999855368799098,
+      "kappa_M_LE": 0.0007839418119733606,
+      "kappa_M_LE_over_kappa": 1.0000144633292751,
+      "e_M": 1.446312009023834e-05,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 1.4462886267685395e-05,
+      "eq16_upper": 1.4463199618397482e-05,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0007839304736664449,
+       0.0007839304857613093
+      ],
+      "record_bracket_over_kappa": [
+       0.9999999999204707,
+       1.0000000153489619
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 2.3459125398068645e-09,
+       "gammaO_eig_vs_leak_rel": 3.336495489056879e-09,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 800,
+    "U0_over_kT": 10.0,
+    "h": 0.005,
+    "kappa": 0.0007836607941612239,
+    "kappa_eig": 0.0007836607937007408,
+    "Delta": 36.17318224742122,
+    "eps": 2.1664137503884968e-05,
+    "lambda3": 58.18083875437655,
+    "C1": 4.776504831224809,
+    "K": 1.000114083833859,
+    "Pfast_norm": 2.000114083833859,
+    "log10_C_reversible_bound": 20.44267730961136,
+    "kappa_Kramers": 0.0008174859503510345,
+    "kappa_over_kappa_Kramers": 0.9586229510424176,
+    "guards": {
+     "lambda0_abs/kappa": 5.952221208869328e-10,
+     "kappa_eig_vs_dirichlet_rel": 5.876051335864433e-10,
+     "h1_backward_error": 1.7730920603864623e-16,
+     "G_residual": 1.1772813869474664e-12,
+     "G_Pslow": 3.531180731799159e-14
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 0.0,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.00039183039708061196,
+      "Gamma_minus": 0.00039183039708061196,
+      "gamma_R": 0.0007740994153151344,
+      "gamma_O": 0.0007740994153152295,
+      "gamma_R_over_kappa": 0.9877990848625733,
+      "gamma_O_over_kappa": 0.9877990848626946,
+      "leak_over_spectral_R": 1.9755981697251466,
+      "leak_over_spectral_O": 1.9755981697253893,
+      "ell_R": 0.0007740994153151344,
+      "ell_O": 0.0007740994153152295,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.00010221975243872868,
+      "delta_O": 0.00010221975243296846,
+      "C1gammaR_over_Delta": 0.00010221632069333996,
+      "C1gammaO_over_Delta": 0.00010221632069335253,
+      "LemmaA_bound_R": 0.00010222676993763937,
+      "LemmaA_bound_O": 0.00010222676993765192,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.00020448373039626486,
+      "identity10_correction_R": 0.00038226901823458465,
+      "identity10_correction_O": 0.000382269018234636,
+      "identity10_residual_R_rel": 1.5882689338128254e-13,
+      "identity10_residual_O_rel": 4.717767477614751e-14,
+      "qbar_O": 0.5061758069886322,
+      "qbar_R": 0.506175806988664,
+      "flux_form_residual_rel": 1.503874852834966e-13,
+      "sector_contrast_Pi_r1": 0.49999638249794315,
+      "f": 1.4469955881946106e-05,
+      "sum_ck2": 1.0000000000000002,
+      "kappa_TST": 0.06344510572177565,
+      "kappa_TST_over_kappa": 80.95990790209544,
+      "kappa_TST_sum_rule_rel": 2.0495650575390377e-13,
+      "kappa_eff": {
+       "t=1/Delta": 0.0008409885048413741,
+       "t=3/Delta": 0.0007849802466579054,
+       "t=10/Delta": 0.0007836608061617878
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.073153730679496,
+       "t=3/Delta": 1.001683703595372,
+       "t=10/Delta": 1.0000000153134672
+      },
+      "tau_int": 1276.043841384009,
+      "tau_int_times_kappa": 0.9999855301235314,
+      "kappa_M_LE": 0.0007836721338001919,
+      "kappa_M_LE_over_kappa": 1.0000144700858489,
+      "e_M": 1.4469876468568121e-05,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 1.4469642402832205e-05,
+      "eq16_upper": 1.4469955881946106e-05,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0007836607940989898,
+       0.0007836608061617878
+      ],
+      "record_bracket_over_kappa": [
+       0.9999999999205854,
+       1.0000000153134672
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 4.245492969272119e-10,
+       "gammaO_eig_vs_leak_rel": 1.1975651748852485e-08,
+       "QSD_positive": true
+      }
+     }
+    ]
+   },
+   {
+    "N": 1600,
+    "U0_over_kT": 10.0,
+    "h": 0.0025,
+    "kappa": 0.0007835933876408935,
+    "kappa_eig": 0.0007835933575570138,
+    "Delta": 36.17058906381719,
+    "eps": 2.166382710158159e-05,
+    "lambda3": 58.181015517595704,
+    "C1": 4.776740915110564,
+    "K": 1.000114133373155,
+    "Pfast_norm": 2.000114133373155,
+    "log10_C_reversible_bound": 20.65811278406189,
+    "kappa_Kramers": 0.0008174859503510345,
+    "kappa_over_kappa_Kramers": 0.9585404951662017,
+    "guards": {
+     "lambda0_abs/kappa": 3.8523798586168005e-08,
+     "kappa_eig_vs_dirichlet_rel": 3.83922072311925e-08,
+     "h1_backward_error": 1.5005422027506652e-15,
+     "G_residual": 5.254056963748022e-12,
+     "G_Pslow": 5.526419843401042e-13
+    },
+    "thresholds": [
+     {
+      "x_c": 0.0,
+      "x_c_effective": 1.1102230246251565e-16,
+      "Qstar": 0.5,
+      "Gamma_plus": 0.00039179669382044676,
+      "Gamma_minus": 0.00039179669382044676,
+      "gamma_R": 0.0007787837320234588,
+      "gamma_O": 0.0007787837320243421,
+      "gamma_R_over_kappa": 0.9938620518073604,
+      "gamma_O_over_kappa": 0.9938620518084876,
+      "leak_over_spectral_R": 1.9877241036147208,
+      "leak_over_spectral_O": 1.9877241036169753,
+      "ell_R": 0.0007787837320234588,
+      "ell_O": 0.0007787837320243421,
+      "ell_R_minus_gamma_R_rel": 0.0,
+      "delta_R": 0.00010285079328944984,
+      "delta_O": 0.00010285079321405555,
+      "C1gammaR_over_Delta": 0.00010284731913587391,
+      "C1gammaO_over_Delta": 0.00010284731913599056,
+      "LemmaA_bound_R": 0.00010285789779491408,
+      "LemmaA_bound_O": 0.00010285789779503074,
+      "LemmaA_holds": true,
+      "confinement_const_2Kd": 0.00020574622515731297,
+      "identity10_correction_R": 0.00038698703820320946,
+      "identity10_correction_O": 0.00038698703820378723,
+      "identity10_residual_R_rel": 5.039175131480063e-13,
+      "identity10_residual_O_rel": 2.758955302628019e-13,
+      "qbar_O": 0.5030879273616505,
+      "qbar_R": 0.5030879273620027,
+      "flux_form_residual_rel": 1.3803078284361644e-12,
+      "sector_contrast_Pi_r1": 0.49999638207564545,
+      "f": 1.4471645060742944e-05,
+      "sum_ck2": 0.9999999999999993,
+      "kappa_TST": 0.12687831609029868,
+      "kappa_TST_over_kappa": 161.91856400458127,
+      "kappa_TST_sum_rule_rel": 8.776548491599789e-13,
+      "kappa_eff": {
+       "t=1/Delta": 0.00084090585481274,
+       "t=3/Delta": 0.0007849125093934271,
+       "t=10/Delta": 0.000783593399633487
+      },
+      "kappa_eff_over_kappa": {
+       "t=1/Delta": 1.0731405701934174,
+       "t=3/Delta": 1.001683426345014,
+       "t=10/Delta": 1.000000015304613
+      },
+      "tau_int": 1276.153607478627,
+      "tau_int_times_kappa": 0.9999855284343244,
+      "kappa_M_LE": 0.000783604727628173,
+      "kappa_M_LE_over_kappa": 1.0000144717751047,
+      "e_M": 1.4471565675491633e-05,
+      "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+      "eq16_lower": 1.4471331549526473e-05,
+      "eq16_upper": 1.4471645060742944e-05,
+      "eq16_holds": true,
+      "record_bracket": [
+       0.0007835933875786869,
+       0.000783593399633487
+      ],
+      "record_bracket_over_kappa": [
+       0.9999999999206136,
+       1.000000015304613
+      ],
+      "bracket_contains_kappa": true,
+      "monotone_keff": true,
+      "guards": {
+       "gammaR_eig_vs_leak_rel": 4.43129678350561e-08,
+       "gammaO_eig_vs_leak_rel": 4.381151984194881e-08,
+       "QSD_positive": true
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "reference": {
+  "U0=3kT": {
+   "N": 800,
+   "U0_over_kT": 3.0,
+   "h": 0.005,
+   "kappa": 0.24186564509614397,
+   "kappa_eig": 0.24186564510308237,
+   "Delta": 10.484638265379257,
+   "eps": 0.023068573180516406,
+   "lambda3": 18.43908108667375,
+   "C1": 2.5064930885898464,
+   "K": 1.0647744769344147,
+   "Pfast_norm": 2.0647744769343706,
+   "log10_C_reversible_bound": 6.9992495970374495,
+   "kappa_Kramers": 0.2689446599113035,
+   "kappa_over_kappa_Kramers": 0.8993138037241935,
+   "guards": {
+    "lambda0_abs/kappa": 2.5282784049898155e-11,
+    "kappa_eig_vs_dirichlet_rel": 2.8686977436535343e-11,
+    "h1_backward_error": 1.0427508929095692e-15,
+    "G_residual": 2.3375402205169096e-12,
+    "G_Pslow": 1.6387929643110138e-13
+   },
+   "thresholds": [
+    {
+     "x_c": 0.0,
+     "x_c_effective": 0.0,
+     "Qstar": 0.5000000000000001,
+     "Gamma_plus": 0.12093282254807201,
+     "Gamma_minus": 0.12093282254807196,
+     "gamma_R": 0.24025527081747833,
+     "gamma_O": 0.24025527081761006,
+     "gamma_R_over_kappa": 0.9933418643312261,
+     "gamma_O_over_kappa": 0.9933418643317707,
+     "leak_over_spectral_R": 1.9866837286624526,
+     "leak_over_spectral_O": 1.986683728663541,
+     "ell_R": 0.24025527081747833,
+     "ell_O": 0.24025527081761006,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.05895165229547723,
+     "delta_O": 0.058951652295464264,
+     "C1gammaR_over_Delta": 0.05743623771835567,
+     "C1gammaO_over_Delta": 0.057436237718387156,
+     "LemmaA_bound_R": 0.06093618279926334,
+     "LemmaA_bound_O": 0.06093618279929878,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.13340486679658953,
+     "identity10_correction_R": 0.1193224482693733,
+     "identity10_correction_O": 0.11932244826955864,
+     "identity10_residual_R_rel": 2.734639583300547e-13,
+     "identity10_residual_O_rel": 1.7029815953075996e-13,
+     "qbar_O": 0.5033510351777248,
+     "qbar_R": 0.5033510351774786,
+     "flux_form_residual_rel": 2.9308726377463676e-13,
+     "sector_contrast_Pi_r1": 0.49618394954194783,
+     "f": 0.015205952867814676,
+     "sum_ck2": 0.9999999999999978,
+     "kappa_TST": 35.539443018763585,
+     "kappa_TST_over_kappa": 146.93878084519324,
+     "kappa_TST_sum_rule_rel": 1.259563700231666e-14,
+     "kappa_eff": {
+      "t=1/Delta": 0.26068647768047293,
+      "t=3/Delta": 0.24237038457375756,
+      "t=10/Delta": 0.24186564776063502
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.0778152373680334,
+      "t=3/Delta": 1.0020868589146381,
+      "t=10/Delta": 1.0000000110164098
+     },
+     "tau_int": 4.07203967466824,
+     "tau_int_times_kappa": 0.984886502770726,
+     "kappa_M_LE": 0.2455771750508479,
+     "kappa_M_LE_over_kappa": 1.0153454201948713,
+     "e_M": 0.01511349722927397,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.01485517323130401,
+     "eq16_upper": 0.015205952867814676,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.2418429401016136,
+      0.24186564776063502
+     ],
+     "record_bracket_over_kappa": [
+      0.9999061255908365,
+      1.0000000110164098
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 1.996751800140702e-11,
+      "gammaO_eig_vs_leak_rel": 7.2119013791470344e-12,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.24186564509778394,
+     "S3.0_residual_rel": 6.780483190050193e-12,
+     "kappa_M_QSD": 0.24189050944180676,
+     "kappa_M_QSD_over_kappa_minus1": 0.00010280230436565674,
+     "NZ_W0": [
+      [
+       -0.12094525472046108,
+       0.12094525472007488
+      ],
+      [
+       0.12094525472010577,
+       -0.12094525472134568
+      ]
+     ],
+     "NZ_W0_Qstar": 0.49999999999993616,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.10304658237561616,
+        "error": 0.058948482090390615,
+        "bound": 0.13341145074028807,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.31607930307894827,
+        "error": 0.05895165231181134,
+        "bound": 0.13340486679693603,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.8969534176185721,
+        "error": 0.05894848209053021,
+        "bound": 0.13341145073985802,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6839206968958966,
+        "error": 0.05895165231170474,
+        "bound": 0.13340486679694583,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.25,
+     "x_c_effective": 0.25,
+     "Qstar": 0.4873691357000042,
+     "Gamma_plus": 0.11787785040603165,
+     "Gamma_minus": 0.12398779469011233,
+     "gamma_R": 0.5820779916959866,
+     "gamma_O": 0.15059335122513268,
+     "gamma_R_over_kappa": 2.4066170764541814,
+     "gamma_O_over_kappa": 0.6226322517415416,
+     "leak_over_spectral_R": 4.694639445364744,
+     "leak_over_spectral_O": 1.2775373041365456,
+     "ell_R": 0.5820779916959866,
+     "ell_O": 0.15059335122513268,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.12106560363078518,
+     "delta_O": 0.029714125778987716,
+     "C1gammaR_over_Delta": 0.1391535336058133,
+     "C1gammaO_over_Delta": 0.03600135593421206,
+     "LemmaA_bound_R": 0.16164733089825345,
+     "LemmaA_bound_O": 0.03734585744059942,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.2933269315963103,
+     "identity10_correction_R": 0.45809019700581677,
+     "identity10_correction_O": 0.03271550081909751,
+     "identity10_residual_R_rel": 4.639442987687743e-13,
+     "identity10_residual_O_rel": 2.9903481366882005e-14,
+     "qbar_O": 0.2200643791354391,
+     "qbar_R": 0.7845167185444144,
+     "flux_form_residual_rel": 4.442448544784717e-13,
+     "sector_contrast_Pi_r1": 0.49193417094925196,
+     "f": 0.031384959344621155,
+     "sum_ck2": 1.0000000000000269,
+     "kappa_TST": 51.13942509636709,
+     "kappa_TST_over_kappa": 211.43732536317287,
+     "kappa_TST_sum_rule_rel": 3.056729745644459e-15,
+     "kappa_eff": {
+      "t=1/Delta": 0.30609107642804334,
+      "t=3/Delta": 0.24901377188435145,
+      "t=10/Delta": 0.2418731574642901
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.2655417693007585,
+      "t=3/Delta": 1.0295541220224396,
+      "t=10/Delta": 1.0000310600876912
+     },
+     "tau_int": 4.006293336249503,
+     "tau_int_times_kappa": 0.9689847222163689,
+     "kappa_M_LE": 0.24960728435730353,
+     "kappa_M_LE_over_kappa": 1.0320080152684858,
+     "e_M": 0.031015277783631078,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.030660953113212232,
+     "eq16_upper": 0.031384959344621155,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.24177336988562828,
+      0.2418731574642901
+     ],
+     "record_bracket_over_kappa": [
+      0.9996184856659613,
+      1.0000310600876912
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 1.7225224589193003e-11,
+      "gammaO_eig_vs_leak_rel": 2.3509052077655532e-11,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.24186564509644737,
+     "S3.0_residual_rel": 1.2543997182147827e-12,
+     "kappa_M_QSD": 0.24405349258472536,
+     "kappa_M_QSD_over_kappa_minus1": 0.009045714151390438,
+     "NZ_W0": [
+      [
+       -0.12510935283798716,
+       0.11894413974541021
+      ],
+      [
+       0.12510935283899294,
+       -0.1189441397467382
+      ]
+     ],
+     "NZ_W0_Qstar": 0.4873691356999315,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.09809697316461717,
+        "error": 0.039504437826204684,
+        "bound": 0.29332987414829403,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.30700733919067413,
+        "error": 0.059000460725135755,
+        "bound": 0.29332693159665657,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.8848083608798677,
+        "error": 0.11291306194952583,
+        "bound": 0.293338953403553,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6715146740231295,
+        "error": 0.09301498933598426,
+        "bound": 0.2933269315966674,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.5,
+     "x_c_effective": 0.5,
+     "Qstar": 0.46162400187276137,
+     "Gamma_plus": 0.111650987004819,
+     "Gamma_minus": 0.130214658091325,
+     "gamma_R": 2.047748757607692,
+     "gamma_O": 0.12582908082020167,
+     "gamma_R_over_kappa": 8.466472188696711,
+     "gamma_O_over_kappa": 0.5202437112148911,
+     "leak_over_spectral_R": 15.72594658407443,
+     "leak_over_spectral_O": 1.1269858350179272,
+     "ell_R": 2.047748757607692,
+     "ell_O": 0.12582908082020167,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.2724079612575624,
+     "delta_O": 0.013867548081142659,
+     "C1gammaR_over_Delta": 0.4895417446170197,
+     "C1gammaO_over_Delta": 0.030081125684696206,
+     "LemmaA_bound_R": 0.9590240523188961,
+     "LemmaA_bound_O": 0.03101406363076646,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.7972958169309162,
+     "identity10_correction_R": 1.917534099516305,
+     "identity10_correction_O": 0.014178093815365632,
+     "identity10_residual_R_rel": 4.76182611344935e-13,
+     "identity10_residual_O_rel": 1.5251137582378367e-13,
+     "qbar_O": 0.11179112558443208,
+     "qbar_R": 0.8898363433370577,
+     "flux_form_residual_rel": 3.98369160159109e-13,
+     "sector_contrast_Pi_r1": 0.4712965046784946,
+     "f": 0.10625347507722271,
+     "sum_ck2": 1.0000000000000808,
+     "kappa_TST": 132.82378357498033,
+     "kappa_TST_over_kappa": 549.1634974540578,
+     "kappa_TST_sum_rule_rel": 1.0485048118687449e-14,
+     "kappa_eff": {
+      "t=1/Delta": 0.5174714616825196,
+      "t=3/Delta": 0.2749023724138398,
+      "t=10/Delta": 0.24189980165130553
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 2.139499644427879,
+      "t=3/Delta": 1.1365912356199386,
+      "t=10/Delta": 1.0001412211938905
+     },
+     "tau_int": 3.701346227978907,
+     "tau_int_times_kappa": 0.8952284931542975,
+     "kappa_M_LE": 0.2701719694420597,
+     "kappa_M_LE_over_kappa": 1.117033257594991,
+     "e_M": 0.10477150684570259,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.10380235901171964,
+     "eq16_upper": 0.10625347507722271,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.2414652588203836,
+      0.24189980165130553
+     ],
+     "record_bracket_over_kappa": [
+      0.9983445921986928,
+      1.0001412211938905
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 6.126493854119452e-13,
+      "gammaO_eig_vs_leak_rel": 2.5652533144002278e-11,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.24186564509688097,
+     "S3.0_residual_rel": 3.0471206401753844e-12,
+     "kappa_M_QSD": 0.254839303952515,
+     "kappa_M_QSD_over_kappa_minus1": 0.05363994068365452,
+     "NZ_W0": [
+      [
+       -0.13719936462709956,
+       0.11763993932488441
+      ],
+      [
+       0.1371993646274101,
+       -0.11763993932541544
+      ]
+     ],
+     "NZ_W0_Qstar": 0.4616240018725935,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.09293540813831033,
+        "error": 0.041840364249563014,
+        "bound": 0.7972967537872012,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.290799225516465,
+        "error": 0.09828430184691525,
+        "bound": 0.7972958169312624,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.8456927080106641,
+        "error": 0.25657270150410505,
+        "bound": 0.7973150346380363,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6395740062192262,
+        "error": 0.19778060420634463,
+        "bound": 0.7972958169312739,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.75,
+     "x_c_effective": 0.75,
+     "Qstar": 0.384925957892545,
+     "Gamma_plus": 0.09310036511993156,
+     "Gamma_minus": 0.14876527997621242,
+     "gamma_R": 8.502304375565359,
+     "gamma_O": 0.11900253864368844,
+     "gamma_R_over_kappa": 35.15300559608459,
+     "gamma_O_over_kappa": 0.4920191893990722,
+     "leak_over_spectral_R": 57.152477896219324,
+     "leak_over_spectral_O": 1.2782177437262443,
+     "ell_R": 8.502304375565359,
+     "ell_O": 0.11900253864368844,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.6373428975256464,
+     "delta_O": 0.004889106361588545,
+     "C1gammaR_over_Delta": 2.0325896435370163,
+     "C1gammaO_over_Delta": 0.02844914942082283,
+     "LemmaA_bound_R": null,
+     "LemmaA_bound_O": 0.029282203194885018,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 3.7425239749094703,
+     "identity10_correction_R": 8.353539095589475,
+     "identity10_correction_O": 0.025902173523738255,
+     "identity10_residual_R_rel": 2.2116356276160313e-12,
+     "identity10_residual_O_rel": 2.0004208591551324e-13,
+     "qbar_O": 0.21679719186814433,
+     "qbar_R": 0.7835812748994415,
+     "flux_form_residual_rel": 5.300668088789606e-13,
+     "sector_contrast_Pi_r1": 0.3965427920738958,
+     "f": 0.33583570860375445,
+     "sum_ck2": 1.0000000000000837,
+     "kappa_TST": 424.44552216086817,
+     "kappa_TST_over_kappa": 1754.8814011685988,
+     "kappa_TST_sum_rule_rel": 7.63366487781686e-15,
+     "kappa_eff": {
+      "t=1/Delta": 1.3031205729067703,
+      "t=3/Delta": 0.3397033417996416,
+      "t=10/Delta": 0.24195567175566227
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 5.387786977306211,
+      "t=3/Delta": 1.4045125824488476,
+      "t=10/Delta": 1.000372217639601
+     },
+     "tau_int": 2.7628385082851845,
+     "tau_int_times_kappa": 0.6682357181028643,
+     "kappa_M_LE": 0.36194659839914844,
+     "kappa_M_LE_over_kappa": 1.4964779237467607,
+     "e_M": 0.33176428189713575,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.3280884579831982,
+     "eq16_upper": 0.33583570860375445,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.2403920060490519,
+      0.24195567175566227
+     ],
+     "record_bracket_over_kappa": [
+      0.9939071998153922,
+      1.000372217639601
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 5.089449953373698e-13,
+      "gammaO_eig_vs_leak_rel": 3.691937586551611e-11,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.2418656450988546,
+     "S3.0_residual_rel": 1.1207202532300238e-11,
+     "kappa_M_QSD": 0.30260949832245343,
+     "kappa_M_QSD_over_kappa_minus1": 0.251147091196698,
+     "NZ_W0": [
+      [
+       -0.18612724731355063,
+       0.11648225100861831
+      ],
+      [
+       0.18612724731252742,
+       -0.11648225100890278
+      ]
+     ],
+     "NZ_W0_Qstar": 0.38492595789244194,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.07834389386302258,
+        "error": 0.07334620458731617,
+        "bound": 3.742524037858655,
+        "holds": true,
+        "applicable": true,
+        "vacuous": true
+       },
+       "t=1/kappa": {
+        "Q": 0.24287707805516445,
+        "error": 0.21522046328592995,
+        "bound": 3.7425239749098163,
+        "holds": true,
+        "applicable": true,
+        "vacuous": true
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.7104159306809361,
+        "error": 0.6183802566905156,
+        "bound": 3.742551440839155,
+        "holds": true,
+        "applicable": true,
+        "vacuous": true
+       },
+       "t=1/kappa": {
+        "Q": 0.5357338660539376,
+        "error": 0.46775865712777476,
+        "bound": 3.7425239749098287,
+        "holds": true,
+        "applicable": true,
+        "vacuous": true
+       }
+      }
+     }
+    },
+    {
+     "x_c": 1.0,
+     "x_c_effective": 1.0,
+     "Qstar": 0.20060038876672442,
+     "Gamma_plus": 0.048518342435601075,
+     "Gamma_minus": 0.19334730266054287,
+     "gamma_R": 33.74186383555392,
+     "gamma_O": 0.11651536556124871,
+     "gamma_R_over_kappa": 139.50664147502718,
+     "gamma_O_over_kappa": 0.48173590554761386,
+     "leak_over_spectral_R": 174.51427235472758,
+     "leak_over_spectral_O": 2.401470448334067,
+     "ell_R": 33.74186383555392,
+     "ell_O": 0.11651536556124871,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 1.3157635598910973,
+     "delta_O": 0.003998944729744408,
+     "C1gammaR_over_Delta": 8.066444102246415,
+     "C1gammaO_over_Delta": 0.027854557410734407,
+     "LemmaA_bound_R": null,
+     "LemmaA_bound_O": 0.028652664704722625,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": null,
+     "identity10_correction_R": 33.5485165328932,
+     "identity10_correction_O": 0.0679970231256272,
+     "identity10_residual_R_rel": 9.10269254118845e-13,
+     "identity10_residual_O_rel": 4.210387788951637e-13,
+     "qbar_O": 0.584686524355778,
+     "qbar_R": 0.41537216678545325,
+     "flux_form_residual_rel": 8.169598368065521e-13,
+     "sector_contrast_Pi_r1": 0.20808548706418803,
+     "f": 0.7299850070189609,
+     "sum_ck2": 0.9999999999999893,
+     "kappa_TST": 1112.7292653197217,
+     "kappa_TST_over_kappa": 4600.609007027025,
+     "kappa_TST_sum_rule_rel": 6.538839087774704e-15,
+     "kappa_eff": {
+      "t=1/Delta": 3.742809347936164,
+      "t=3/Delta": 0.4603656433243186,
+      "t=10/Delta": 0.242040145904311
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 15.474745685557618,
+      "t=3/Delta": 1.9033941060183175,
+      "t=10/Delta": 1.000721478274013
+     },
+     "tau_int": 1.141700464664194,
+     "tau_int_times_kappa": 0.2761381193925726,
+     "kappa_M_LE": 0.8758864789409786,
+     "kappa_M_LE_over_kappa": 3.6213761511801525,
+     "e_M": 0.7238618806074274,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.7131452944638642,
+     "eq16_upper": 0.7299850070189609,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.23650248146343542,
+      0.242040145904311
+     ],
+     "record_bracket_over_kappa": [
+      0.9778258560426114,
+      1.000721478274013
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 2.857597011017714e-13,
+      "gammaO_eig_vs_leak_rel": 4.872652707255722e-11,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.24186564510244596,
+     "S3.0_residual_rel": 2.6055733164378473e-11,
+     "kappa_M_QSD": 0.5732440820317242,
+     "kappa_M_QSD_over_kappa_minus1": 1.3700930398935078,
+     "NZ_W0": [
+      [
+       -0.45825109631633093,
+       0.11499298571483547
+      ],
+      [
+       0.45825109631947336,
+       -0.11499298571539329
+      ]
+     ],
+     "NZ_W0_Qstar": 0.20060038876764733,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.042092954480163654,
+        "error": 0.1374884492077579,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.12715904308307113,
+        "error": 0.4242740495546894,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.3723142429035673,
+        "error": 1.2508019056164636,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.280159206126504,
+        "error": 0.9401155433065631,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      }
+     }
+    }
+   ]
+  },
+  "U0=6kT": {
+   "N": 800,
+   "U0_over_kT": 6.0,
+   "h": 0.005,
+   "kappa": 0.02484804674357411,
+   "kappa_eig": 0.024848046738248943,
+   "Delta": 20.03043517110788,
+   "eps": 0.0012405145735133708,
+   "lambda3": 31.239035136024665,
+   "C1": 3.624806516437213,
+   "K": 1.0049089293996138,
+   "Pfast_norm": 2.0049089293996136,
+   "log10_C_reversible_bound": 12.736932647377177,
+   "kappa_Kramers": 0.026779932340351968,
+   "kappa_over_kappa_Kramers": 0.9278606991151022,
+   "guards": {
+    "lambda0_abs/kappa": 2.148574268469773e-10,
+    "kappa_eig_vs_dirichlet_rel": 2.1430929542809763e-10,
+    "h1_backward_error": 7.877681982820719e-16,
+    "G_residual": 1.681279361423235e-12,
+    "G_Pslow": 1.298460628172719e-13
+   },
+   "thresholds": [
+    {
+     "x_c": 0.0,
+     "x_c_effective": 0.0,
+     "Qstar": 0.4999999999999998,
+     "Gamma_plus": 0.01242402337178705,
+     "Gamma_minus": 0.01242402337178706,
+     "gamma_R": 0.024615917789700393,
+     "gamma_O": 0.02461591778970179,
+     "gamma_R_over_kappa": 0.9906580603188156,
+     "gamma_O_over_kappa": 0.9906580603188719,
+     "leak_over_spectral_R": 1.9813161206376306,
+     "leak_over_spectral_O": 1.9813161206377448,
+     "ell_R": 0.024615917789700393,
+     "ell_O": 0.02461591778970179,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.004461885015449625,
+     "delta_O": 0.004461885015440764,
+     "C1gammaR_over_Delta": 0.0044546181073934965,
+     "C1gammaO_over_Delta": 0.004454618107393749,
+     "LemmaA_bound_R": 0.004474550521167536,
+     "LemmaA_bound_O": 0.004474550521167791,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.009007767812183152,
+     "identity10_correction_R": 0.012191894417914554,
+     "identity10_correction_O": 0.01219189441791389,
+     "identity10_residual_R_rel": 9.829708867587307e-14,
+     "identity10_residual_O_rel": 6.855663428956494e-14,
+     "qbar_O": 0.5047149819391038,
+     "qbar_R": 0.5047149819391764,
+     "flux_form_residual_rel": 1.9519791188760039e-13,
+     "sector_contrast_Pi_r1": 0.4997997836268274,
+     "f": 0.0008007051463057024,
+     "sum_ck2": 0.9999999999999973,
+     "kappa_TST": 2.632899882241875,
+     "kappa_TST_over_kappa": 105.9600341794577,
+     "kappa_TST_sum_rule_rel": 1.922829282813432e-14,
+     "kappa_eff": {
+      "t=1/Delta": 0.02660991585284882,
+      "t=3/Delta": 0.02489922494156903,
+      "t=10/Delta": 0.02484804763175682
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.0709057386866976,
+      "t=3/Delta": 1.0020596467208496,
+      "t=10/Delta": 1.0000000357445684
+     },
+     "tau_int": 40.21239826152925,
+     "tau_int_times_kappa": 0.9991995516736971,
+     "kappa_M_LE": 0.024867952254334674,
+     "kappa_M_LE_over_kappa": 1.000801089557098,
+     "e_M": 0.0008004483263029127,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.0007997118599026231,
+     "eq16_upper": 0.0008007051463057024,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.024848040356986543,
+      0.02484804763175682
+     ],
+     "record_bracket_over_kappa": [
+      0.9999997429742614,
+      1.0000000357445684
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 6.758523838358976e-11,
+      "gammaO_eig_vs_leak_rel": 6.286180793121967e-11,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.02484804674371837,
+     "S3.0_residual_rel": 5.805671799918756e-12,
+     "kappa_M_QSD": 0.024848232758952066,
+     "kappa_M_QSD_over_kappa_minus1": 7.486116710753166e-06,
+     "NZ_W0": [
+      [
+       -0.012424116378924231,
+       0.012424116379404448
+      ],
+      [
+       0.012424116379403403,
+       -0.012424116380027835
+      ]
+     ],
+     "NZ_W0_Qstar": 0.500000000000021,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.006167957617542139,
+        "error": 0.004461544124013443,
+        "bound": 0.00900850010053873,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3160616569464577,
+        "error": 0.00446188484450329,
+        "bound": 0.00900776781255502,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9938320423851181,
+        "error": 0.004461544123946495,
+        "bound": 0.009008500100761095,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6839383432681294,
+        "error": 0.0044618848449037634,
+        "bound": 0.009007767812484918,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.25,
+     "x_c_effective": 0.25,
+     "Qstar": 0.49892235261955376,
+     "Gamma_plus": 0.012397245939304637,
+     "Gamma_minus": 0.012450800804269474,
+     "gamma_R": 0.09915750475045973,
+     "gamma_O": 0.014120999173835323,
+     "gamma_R_over_kappa": 3.9905553049598392,
+     "gamma_O_over_kappa": 0.5682941327163721,
+     "leak_over_spectral_R": 7.963945958918391,
+     "leak_over_spectral_O": 1.1390432393589647,
+     "ell_R": 0.09915750475045973,
+     "ell_O": 0.014120999173835323,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.013752933850351872,
+     "delta_O": 0.0019295369457482023,
+     "C1gammaR_over_Delta": 0.017944031984465394,
+     "C1gammaO_over_Delta": 0.0025554057805870275,
+     "LemmaA_bound_R": 0.018271903607210243,
+     "LemmaA_bound_O": 0.002561952609093896,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.02802633641409234,
+     "identity10_correction_R": 0.08670670394619201,
+     "identity10_correction_O": 0.0017237532345312744,
+     "identity10_residual_R_rel": 1.4085884609214525e-13,
+     "identity10_residual_O_rel": 4.7435637014483765e-14,
+     "qbar_O": 0.12649328082471414,
+     "qbar_R": 0.878057619471875,
+     "flux_form_residual_rel": 1.9324075137758726e-13,
+     "sector_contrast_Pi_r1": 0.4992955532776121,
+     "f": 0.0028111696720199975,
+     "sum_ck2": 0.9999999999999971,
+     "kappa_TST": 5.4446797453953595,
+     "kappa_TST_over_kappa": 219.11902378416903,
+     "kappa_TST_sum_rule_rel": 9.78766569825823e-16,
+     "kappa_eff": {
+      "t=1/Delta": 0.03693823088516275,
+      "t=3/Delta": 0.026179724582732097,
+      "t=10/Delta": 0.024849239321723064
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.4865647697123419,
+      "t=3/Delta": 1.0535928579377116,
+      "t=10/Delta": 1.000047994844877
+     },
+     "tau_int": 40.13155787989442,
+     "tau_int_times_kappa": 0.9971908260920666,
+     "kappa_M_LE": 0.0249180458678628,
+     "kappa_M_LE_over_kappa": 1.002817087596907,
+     "e_M": 0.002809173907933411,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.002807682375073238,
+     "eq16_upper": 0.0028111696720199975,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.02484799701303306,
+      0.024849239321723064
+     ],
+     "record_bracket_over_kappa": [
+      0.9999979986136712,
+      1.000047994844877
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 5.356350683134024e-11,
+      "gammaO_eig_vs_leak_rel": 3.7638821157429083e-10,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.024848046743661478,
+     "S3.0_residual_rel": 3.516075691812268e-12,
+     "kappa_M_QSD": 0.02487461377367796,
+     "kappa_M_QSD_over_kappa_minus1": 0.0010691798183581902,
+     "NZ_W0": [
+      [
+       -0.012464112949628715,
+       0.012410500824425573
+      ],
+      [
+       0.012464112949168035,
+       -0.012410500824049243
+      ]
+     ],
+     "NZ_W0_Qstar": 0.49892235261961376,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.005984790380097582,
+        "error": 0.0020306647056901493,
+        "bound": 0.028026564078739755,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.31531717545682686,
+        "error": 0.005745285734167488,
+        "bound": 0.028026336414464167,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9926002672255863,
+        "error": 0.013877476199996075,
+        "bound": 0.028027979299227262,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.682803270108433,
+        "error": 0.010158123760028809,
+        "bound": 0.02802633641439409,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.5,
+     "x_c_effective": 0.5,
+     "Qstar": 0.49415429244242814,
+     "Gamma_plus": 0.012278768957147246,
+     "Gamma_minus": 0.012569277786426865,
+     "gamma_R": 0.8538867063571698,
+     "gamma_O": 0.012580792401471771,
+     "gamma_R_over_kappa": 34.36433918404436,
+     "gamma_O_over_kappa": 0.5063091087723125,
+     "leak_over_spectral_R": 67.93442876083564,
+     "leak_over_spectral_O": 1.0245972088389792,
+     "ell_R": 0.8538867063571698,
+     "ell_O": 0.012580792401471771,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.06647907025991026,
+     "delta_O": 0.0009334921883776223,
+     "C1gammaR_over_Delta": 0.15452355732975245,
+     "C1gammaO_over_Delta": 0.0022766823530912016,
+     "LemmaA_bound_R": 0.18276506538931409,
+     "LemmaA_bound_O": 0.002281877463243685,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.14312568512195661,
+     "identity10_correction_R": 0.8413174285707247,
+     "identity10_correction_O": 0.0003020234443254794,
+     "identity10_residual_R_rel": 1.452448595009508e-12,
+     "identity10_residual_O_rel": 7.770305924942753e-14,
+     "qbar_O": 0.024542459239723365,
+     "qbar_R": 0.9761272982799365,
+     "flux_form_residual_rel": 1.1256338598344306e-12,
+     "sector_contrast_Pi_r1": 0.49487913245245135,
+     "f": 0.02024465509049511,
+     "sum_ck2": 1.0000000000000056,
+     "kappa_TST": 36.34898585376039,
+     "kappa_TST_over_kappa": 1462.8508320542542,
+     "kappa_TST_sum_rule_rel": 2.736692115885346e-15,
+     "kappa_eff": {
+      "t=1/Delta": 0.11102464114610859,
+      "t=3/Delta": 0.03286491279027323,
+      "t=10/Delta": 0.024854439219332027
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 4.4681436046807335,
+      "t=3/Delta": 1.3226356634560157,
+      "t=10/Delta": 1.0002572627065573
+     },
+     "tau_int": 39.43041009867412,
+     "tau_int_times_kappa": 0.9797686732501513,
+     "kappa_M_LE": 0.02536113617630433,
+     "kappa_M_LE_over_kappa": 1.0206490851383685,
+     "e_M": 0.020231326749848684,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.020219541300819602,
+     "eq16_upper": 0.02024465509049511,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.02484770872171197,
+      0.024854439219332027
+     ],
+     "record_bracket_over_kappa": [
+      0.9999863964413127,
+      1.0002572627065573
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 7.848783990377374e-12,
+      "gammaO_eig_vs_leak_rel": 6.615320842803177e-10,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.02484804674314007,
+     "S3.0_residual_rel": 1.746783946265118e-11,
+     "kappa_M_QSD": 0.025098282411148365,
+     "kappa_M_QSD_over_kappa_minus1": 0.010070637348545963,
+     "NZ_W0": [
+      [
+       -0.012695858424526394,
+       0.012402423986622209
+      ],
+      [
+       0.012695858424979695,
+       -0.012402423986621969
+      ]
+     ],
+     "NZ_W0_Qstar": 0.49415429244230186,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.0059564536842468,
+        "error": 0.001404444347182456,
+        "bound": 0.14312572847119281,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.31231452838681306,
+        "error": 0.022730823433799795,
+        "bound": 0.1431256851223284,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9837718265750399,
+        "error": 0.06947155180321964,
+        "bound": 0.14312887135363492,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6765227733157868,
+        "error": 0.048084405298464264,
+        "bound": 0.14312568512225834,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.75,
+     "x_c_effective": 0.75,
+     "Qstar": 0.4509177099186335,
+     "Gamma_plus": 0.011204424333563596,
+     "Gamma_minus": 0.013643622410010516,
+     "gamma_R": 8.656607024668544,
+     "gamma_O": 0.012415078388840404,
+     "gamma_R_over_kappa": 348.3817908909563,
+     "gamma_O_over_kappa": 0.49964001263202046,
+     "leak_over_spectral_R": 634.480108326442,
+     "leak_over_spectral_O": 1.108051428545973,
+     "ell_R": 8.656607024668544,
+     "ell_O": 0.012415078388840404,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.3565049451194376,
+     "delta_O": 0.00038249945730256285,
+     "C1gammaR_over_Delta": 1.5665423783960233,
+     "C1gammaO_over_Delta": 0.0022466939265932307,
+     "LemmaA_bound_R": null,
+     "LemmaA_bound_O": 0.0022517529262167505,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 1.113466218608741,
+     "identity10_correction_R": 8.642963402258488,
+     "identity10_correction_O": 0.0012106540552758397,
+     "identity10_residual_R_rel": 3.3345145822554814e-12,
+     "identity10_residual_O_rel": 8.639227422826383e-14,
+     "qbar_O": 0.0974790442575833,
+     "qbar_R": 0.9025812087698342,
+     "flux_form_residual_rel": 8.819057441256948e-12,
+     "sector_contrast_Pi_r1": 0.4518626179443589,
+     "f": 0.17533398139897582,
+     "sum_ck2": 1.0000000000000395,
+     "kappa_TST": 340.08813591877566,
+     "kappa_TST_over_kappa": 13686.715073760273,
+     "kappa_TST_sum_rule_rel": 5.1814391581890035e-15,
+     "kappa_eff": {
+      "t=1/Delta": 0.8138728317872662,
+      "t=3/Delta": 0.07049003282704192,
+      "t=10/Delta": 0.02487189896989311
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 32.75399632760832,
+      "t=3/Delta": 2.8368440205575176,
+      "t=10/Delta": 1.0009599235933975
+     },
+     "tau_int": 33.192140838072625,
+     "tau_int_times_kappa": 0.8247598670637237,
+     "kappa_M_LE": 0.030127613789013654,
+     "kappa_M_LE_over_kappa": 1.2124741272391915,
+     "e_M": 0.1752401329362763,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.17511647703981828,
+     "eq16_upper": 0.17533398139897582,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.024845219313335207,
+      0.02487189896989311
+     ],
+     "record_bracket_over_kappa": [
+      0.9998862111670956,
+      1.0009599235933975
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 1.2129515926705615e-12,
+      "gammaO_eig_vs_leak_rel": 6.018376555532044e-10,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.02484804674444467,
+     "S3.0_residual_rel": 3.5035372279442374e-11,
+     "kappa_M_QSD": 0.02748713566711189,
+     "kappa_M_QSD_over_kappa_minus1": 0.10620910974502529,
+     "NZ_W0": [
+      [
+       -0.015092699399687468,
+       0.012394436266740399
+      ],
+      [
+       0.015092699398985013,
+       -0.012394436267424423
+      ]
+     ],
+     "NZ_W0_Qstar": 0.4509177099233158,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.0054644459797412465,
+        "error": 0.0028580348043987435,
+        "bound": 1.1134662228900432,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.28499908103911153,
+        "error": 0.12535078202864391,
+        "bound": 1.1134662186091127,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.8982380053338473,
+        "error": 0.39407153606351364,
+        "bound": 1.1134718447583107,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6175315103194656,
+        "error": 0.2710674240176556,
+        "bound": 1.1134662186090427,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 1.0,
+     "x_c_effective": 1.0,
+     "Qstar": 0.2180296101320188,
+     "Gamma_plus": 0.005417609944043642,
+     "Gamma_minus": 0.01943043679953047,
+     "gamma_R": 61.75926906492327,
+     "gamma_O": 0.01239204911944606,
+     "gamma_R_over_kappa": 2485.4778205411526,
+     "gamma_O_over_kappa": 0.4987132086207434,
+     "leak_over_spectral_R": 3178.4807362856436,
+     "leak_over_spectral_O": 2.287364584648701,
+     "ell_R": 61.75926906492327,
+     "ell_O": 0.01239204911944606,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 1.2314129556888034,
+     "delta_O": 0.0001345938826785592,
+     "C1gammaR_over_Delta": 11.176262474808285,
+     "C1gammaO_over_Delta": 0.002242526436218892,
+     "LemmaA_bound_R": null,
+     "LemmaA_bound_O": 0.002247566663879807,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": null,
+     "identity10_correction_R": 61.73983862812237,
+     "identity10_correction_O": 0.00697443917540251,
+     "identity10_residual_R_rel": 7.026427422070152e-11,
+     "identity10_residual_O_rel": 1.7130747123424054e-14,
+     "qbar_O": 0.5628567617604983,
+     "qbar_R": 0.4371477108531179,
+     "flux_form_residual_rel": 1.504577645519178e-11,
+     "sector_contrast_Pi_r1": 0.21860310564509583,
+     "f": 0.7197104743408602,
+     "sum_ck2": 1.0000000000000826,
+     "kappa_TST": 1557.1761463945575,
+     "kappa_TST_over_kappa": 62667.949817715744,
+     "kappa_TST_sum_rule_rel": 0.0,
+     "kappa_eff": {
+      "t=1/Delta": 6.335006780800603,
+      "t=3/Delta": 0.2391159232940981,
+      "t=10/Delta": 0.0249133150355245
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 254.94988987168105,
+      "t=3/Delta": 9.623127554520366,
+      "t=10/Delta": 1.0026266970850441
+     },
+     "tau_int": 11.291832415819847,
+     "tau_int_times_kappa": 0.2805799796888969,
+     "kappa_M_LE": 0.08855958565228092,
+     "kappa_M_LE_over_kappa": 3.5640461629115006,
+     "e_M": 0.7194200203111031,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.7188176630087302,
+     "eq16_upper": 0.7197104743408602,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.02482232425504778,
+      0.0249133150355245
+     ],
+     "record_bracket_over_kappa": [
+      0.9989648084297418,
+      1.0026266970850441
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 1.1459017820840834e-13,
+      "gammaO_eig_vs_leak_rel": 5.98732142954619e-10,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.024848046752851613,
+     "S3.0_residual_rel": 3.7336948345231235e-10,
+     "kappa_M_QSD": 0.056797741250256606,
+     "kappa_M_QSD_over_kappa_minus1": 1.285803058743236,
+     "NZ_W0": [
+      [
+       -0.04441415186964144,
+       0.012383589380573193
+      ],
+      [
+       0.04441415187091498,
+       -0.012383589380615165
+      ]
+     ],
+     "NZ_W0_Qstar": 0.21802961011673555,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.0027239839060936104,
+        "error": 0.00839215683400814,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.1378344087695661,
+        "error": 0.43153025302821413,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.43452976795701614,
+        "error": 1.3607156651819663,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.2986694536426453,
+        "error": 0.9352327116144433,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      }
+     }
+    }
+   ]
+  },
+  "U0=10kT": {
+   "N": 800,
+   "U0_over_kT": 10.0,
+   "h": 0.005,
+   "kappa": 0.0007836607941612239,
+   "kappa_eig": 0.0007836607937007408,
+   "Delta": 36.17318224742122,
+   "eps": 2.1664137503884968e-05,
+   "lambda3": 58.18083875437655,
+   "C1": 4.776504831224809,
+   "K": 1.000114083833859,
+   "Pfast_norm": 2.000114083833859,
+   "log10_C_reversible_bound": 20.44267730961136,
+   "kappa_Kramers": 0.0008174859503510345,
+   "kappa_over_kappa_Kramers": 0.9586229510424176,
+   "guards": {
+    "lambda0_abs/kappa": 5.952221208869328e-10,
+    "kappa_eig_vs_dirichlet_rel": 5.876051335864433e-10,
+    "h1_backward_error": 1.7730920603864623e-16,
+    "G_residual": 1.1772813869474664e-12,
+    "G_Pslow": 3.531180731799159e-14
+   },
+   "thresholds": [
+    {
+     "x_c": 0.0,
+     "x_c_effective": 0.0,
+     "Qstar": 0.5,
+     "Gamma_plus": 0.00039183039708061196,
+     "Gamma_minus": 0.00039183039708061196,
+     "gamma_R": 0.0007740994153151344,
+     "gamma_O": 0.0007740994153152295,
+     "gamma_R_over_kappa": 0.9877990848625733,
+     "gamma_O_over_kappa": 0.9877990848626946,
+     "leak_over_spectral_R": 1.9755981697251466,
+     "leak_over_spectral_O": 1.9755981697253893,
+     "ell_R": 0.0007740994153151344,
+     "ell_O": 0.0007740994153152295,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.00010221975243872868,
+     "delta_O": 0.00010221975243296846,
+     "C1gammaR_over_Delta": 0.00010221632069333996,
+     "C1gammaO_over_Delta": 0.00010221632069335253,
+     "LemmaA_bound_R": 0.00010222676993763937,
+     "LemmaA_bound_O": 0.00010222676993765192,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.00020448373039626486,
+     "identity10_correction_R": 0.00038226901823458465,
+     "identity10_correction_O": 0.000382269018234636,
+     "identity10_residual_R_rel": 1.5882689338128254e-13,
+     "identity10_residual_O_rel": 4.717767477614751e-14,
+     "qbar_O": 0.5061758069886322,
+     "qbar_R": 0.506175806988664,
+     "flux_form_residual_rel": 1.503874852834966e-13,
+     "sector_contrast_Pi_r1": 0.49999638249794315,
+     "f": 1.4469955881946106e-05,
+     "sum_ck2": 1.0000000000000002,
+     "kappa_TST": 0.06344510572177565,
+     "kappa_TST_over_kappa": 80.95990790209544,
+     "kappa_TST_sum_rule_rel": 2.0495650575390377e-13,
+     "kappa_eff": {
+      "t=1/Delta": 0.0008409885048413741,
+      "t=3/Delta": 0.0007849802466579054,
+      "t=10/Delta": 0.0007836608061617878
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.073153730679496,
+      "t=3/Delta": 1.001683703595372,
+      "t=10/Delta": 1.0000000153134672
+     },
+     "tau_int": 1276.043841384009,
+     "tau_int_times_kappa": 0.9999855301235314,
+     "kappa_M_LE": 0.0007836721338001919,
+     "kappa_M_LE_over_kappa": 1.0000144700858489,
+     "e_M": 1.4469876468568121e-05,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 1.4469642402832205e-05,
+     "eq16_upper": 1.4469955881946106e-05,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.0007836607940989898,
+      0.0007836608061617878
+     ],
+     "record_bracket_over_kappa": [
+      0.9999999999205854,
+      1.0000000153134672
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 4.245492969272119e-10,
+      "gammaO_eig_vs_leak_rel": 1.1975651748852485e-08,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.0007836607917592667,
+     "S3.0_residual_rel": 3.0650470608610396e-09,
+     "kappa_M_QSD": 0.0007836609301139813,
+     "kappa_M_QSD_over_kappa_minus1": 1.7348418901441676e-07,
+     "NZ_W0": [
+      [
+       -0.0003918304651870484,
+       0.00039183046625797615
+      ],
+      [
+       0.0003918304662578495,
+       -0.00039183046492693297
+      ]
+     ],
+     "NZ_W0_Qstar": 0.5000000000000808,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.00010839721102879882,
+        "error": 0.00010220745867185553,
+        "bound": 0.00020451148119217207,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3160603121864817,
+        "error": 0.00010221924312267072,
+        "bound": 0.00020448373050758816,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9998916027891003,
+        "error": 0.0001022074587002321,
+        "bound": 0.00020451148108615948,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6839396884088641,
+        "error": 0.00010221924292218635,
+        "bound": 0.00020448373051898733,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.25,
+     "x_c_effective": 0.25,
+     "Qstar": 0.49996800585358947,
+     "Gamma_plus": 0.0003918053245224274,
+     "Gamma_minus": 0.00039185546963879653,
+     "gamma_R": 0.005937930758604668,
+     "gamma_O": 0.0004178600533029211,
+     "gamma_R_over_kappa": 7.577169615790486,
+     "gamma_O_over_kappa": 0.533215463139469,
+     "leak_over_spectral_R": 15.153369593330208,
+     "leak_over_spectral_O": 1.0664991697401047,
+     "ell_R": 0.005937930758604668,
+     "ell_O": 0.0004178600533029211,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.0005516618112884586,
+     "delta_O": 3.836186240880324e-05,
+     "C1gammaR_over_Delta": 0.0007840768545591688,
+     "C1gammaO_over_Delta": 5.5176526901211384e-05,
+     "LemmaA_bound_R": 0.0007846921134833061,
+     "LemmaA_bound_O": 5.517957151832366e-05,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.0011040585609112486,
+     "identity10_correction_R": 0.005546075288965972,
+     "identity10_correction_O": 2.605472878052805e-05,
+     "identity10_residual_R_rel": 2.5662459577436607e-13,
+     "identity10_residual_O_rel": 8.758175709070025e-14,
+     "qbar_O": 0.06602980043658394,
+     "qbar_R": 0.9376497672164477,
+     "flux_form_residual_rel": 2.4707899086416053e-13,
+     "sector_contrast_Pi_r1": 0.49997702832099966,
+     "f": 9.188051108377504e-05,
+     "sum_ck2": 0.9999999999999998,
+     "kappa_TST": 0.21295675603661818,
+     "kappa_TST_over_kappa": 271.7460891539844,
+     "kappa_TST_sum_rule_rel": 1.7425699606221878e-13,
+     "kappa_eff": {
+      "t=1/Delta": 0.0015443462532555845,
+      "t=3/Delta": 0.0008696634507015934,
+      "t=10/Delta": 0.0007837368994778165
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 1.9706820409569494,
+      "t=3/Delta": 1.1097447482139524,
+      "t=10/Delta": 1.0000971151257785
+     },
+     "tau_int": 1275.945062145507,
+     "tau_int_times_kappa": 0.9999081207070403,
+     "kappa_M_LE": 0.0007837328029770308,
+     "kappa_M_LE_over_kappa": 1.0000918877355398,
+     "e_M": 9.187929295970578e-05,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 9.187852057174899e-05,
+     "eq16_upper": 9.188051108377504e-05,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.0007836607932065401,
+      0.0007837328029770308
+     ],
+     "record_bracket_over_kappa": [
+      0.9999999987817639,
+      1.0000918877355398
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 5.430466465800384e-11,
+      "gammaO_eig_vs_leak_rel": 8.852997014818323e-09,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.0007836607941059966,
+     "S3.0_residual_rel": 7.047348484698994e-11,
+     "kappa_M_QSD": 0.0007836927260650938,
+     "kappa_M_QSD_over_kappa_minus1": 4.074709888235439e-05,
+     "NZ_W0": [
+      [
+       -0.0003918714375733931,
+       0.0003918212894801527
+      ],
+      [
+       0.0003918714366403121,
+       -0.0003918212884917007
+      ]
+     ],
+     "NZ_W0_Qstar": 0.49996800585325857,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.00010541268754472218,
+        "error": 3.887055238976729e-05,
+        "bound": 0.0011040635222207803,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3160389923603919,
+        "error": 0.0002030549736110047,
+        "bound": 0.0011040585610225238,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9998480586908811,
+        "error": 0.0005583830647171939,
+        "bound": 0.001104132063288579,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6839034438218048,
+        "error": 0.0003942250499929751,
+        "bound": 0.0011040585610339673,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.5,
+     "x_c_effective": 0.5,
+     "Qstar": 0.4995349548015821,
+     "Gamma_plus": 0.0003914659593910989,
+     "Gamma_minus": 0.00039219483477012494,
+     "gamma_R": 0.18484613784560888,
+     "gamma_O": 0.000392588994502505,
+     "gamma_R_over_kappa": 235.875188886354,
+     "gamma_O_over_kappa": 0.5009680175753911,
+     "leak_over_spectral_R": 471.31201499364914,
+     "leak_over_spectral_O": 1.0028687937851681,
+     "ell_R": 0.18484613784560888,
+     "ell_O": 0.000392588994502505,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.009464998370315286,
+     "delta_O": 1.9781101493722436e-05,
+     "C1gammaR_over_Delta": 0.024408095047146177,
+     "C1gammaO_over_Delta": 5.183959807850713e-05,
+     "LemmaA_bound_R": 0.025018755202079825,
+     "LemmaA_bound_O": 5.184228556175412e-05,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.019113061442640005,
+     "identity10_correction_R": 0.18445394301084034,
+     "identity10_correction_O": 1.1230351115010641e-06,
+     "identity10_residual_R_rel": 4.0298738708966214e-12,
+     "identity10_residual_O_rel": 2.4261652394363906e-13,
+     "qbar_O": 0.0030140576083920304,
+     "qbar_R": 0.9971411640076753,
+     "flux_form_residual_rel": 2.6097770041639207e-12,
+     "sector_contrast_Pi_r1": 0.49955111083116394,
+     "f": 0.0017938871530889244,
+     "sum_ck2": 1.0000000000000007,
+     "kappa_TST": 5.039600894189856,
+     "kappa_TST_over_kappa": 6430.844737593252,
+     "kappa_TST_sum_rule_rel": 1.0926869642573175e-14,
+     "kappa_eff": {
+      "t=1/Delta": 0.011659831620838989,
+      "t=3/Delta": 0.0014198336275026942,
+      "t=10/Delta": 0.0007840785337285317
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 14.878671623886534,
+      "t=3/Delta": 1.8117961726315344,
+      "t=10/Delta": 1.0005330617155026
+     },
+     "tau_int": 1273.773213757781,
+     "tau_int_times_kappa": 0.998206128274717,
+     "kappa_M_LE": 0.0007850691074354455,
+     "kappa_M_LE_over_kappa": 1.0017970954840596,
+     "e_M": 0.0017938717252830045,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.0017938482900709733,
+     "eq16_upper": 0.0017938871530889244,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.0007836607820493301,
+      0.0007840785337285317
+     ],
+     "record_bracket_over_kappa": [
+      0.9999999845444688,
+      1.0005330617155026
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 9.825844230797766e-12,
+      "gammaO_eig_vs_leak_rel": 2.1145565973649854e-08,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.0007836607928114236,
+     "S3.0_residual_rel": 1.7224292358866611e-09,
+     "kappa_M_QSD": 0.0007843622881876118,
+     "kappa_M_QSD_over_kappa_minus1": 0.0008951500848510818,
+     "NZ_W0": [
+      [
+       -0.0003925459093038851,
+       0.0003918163808474934
+      ],
+      [
+       0.0003925459086796811,
+       -0.0003918163788837267
+      ]
+     ],
+     "NZ_W0_Qstar": 0.4995349548021824,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.00010645046051908162,
+        "error": 2.1439216841713804e-05,
+        "bound": 0.019113061754957084,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3157656682927229,
+        "error": 0.0031019952715897236,
+        "bound": 0.01911306144275129,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9989956715816528,
+        "error": 0.009769661045435135,
+        "bound": 0.01911321848950678,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.683316092114757,
+        "error": 0.00668896436390557,
+        "bound": 0.019113061442762737,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 0.75,
+     "x_c_effective": 0.75,
+     "Qstar": 0.481907168877331,
+     "Gamma_plus": 0.0003776517546743962,
+     "Gamma_minus": 0.0004060090394868277,
+     "gamma_R": 6.8658739233659265,
+     "gamma_O": 0.0003918333568621495,
+     "gamma_R_over_kappa": 8761.282910311573,
+     "gamma_O_over_kappa": 0.5000037768656536,
+     "leak_over_spectral_R": 16910.643004510443,
+     "leak_over_spectral_O": 1.0375520622166323,
+     "ell_R": 6.8658739233659265,
+     "ell_O": 0.0003918333568621495,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 0.18632432531967794,
+     "delta_O": 9.329687656498213e-06,
+     "C1gammaR_over_Delta": 0.9066075453694905,
+     "C1gammaO_over_Delta": 5.173981955155515e-05,
+     "LemmaA_bound_R": 9.707503127060113,
+     "LemmaA_bound_O": 5.174249669899749e-05,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": 0.45803404897476696,
+     "identity10_correction_R": 6.8654679143264845,
+     "identity10_correction_O": 1.4181602187777012e-05,
+     "identity10_residual_R_rel": 1.1043474835058312e-10,
+     "identity10_residual_O_rel": 6.287281148184833e-14,
+     "qbar_O": 0.03619475044858145,
+     "qbar_R": 0.9638087827657997,
+     "flux_form_residual_rel": 8.029513309610083e-11,
+     "sector_contrast_Pi_r1": 0.4819291722844488,
+     "f": 0.06975903207950584,
+     "sum_ck2": 1.0000000000000184,
+     "kappa_TST": 206.32582600480114,
+     "kappa_TST_over_kappa": 263284.6092876676,
+     "kappa_TST_sum_rule_rel": 1.239764259408242e-15,
+     "kappa_eff": {
+      "t=1/Delta": 0.4178598908193653,
+      "t=3/Delta": 0.014449412006639411,
+      "t=10/Delta": 0.0007857731213109616
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 533.2152558003281,
+      "t=3/Delta": 18.43835000333921,
+      "t=10/Delta": 1.0026954610533996
+     },
+     "tau_int": 1187.0460891865787,
+     "tau_int_times_kappa": 0.9302414809579292,
+     "kappa_M_LE": 0.0008424272731358294,
+     "kappa_M_LE_over_kappa": 1.0749896886668995,
+     "e_M": 0.0697585190420707,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.06975752081024274,
+     "eq16_upper": 0.06975903207950584,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.0007836603619644964,
+      0.0007857731213109616
+     ],
+     "record_bracket_over_kappa": [
+      0.9999994484900473,
+      1.0026954610533996
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 1.1875367919441766e-13,
+      "gammaO_eig_vs_leak_rel": 9.566444243471093e-09,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.000783660796243755,
+     "S3.0_residual_rel": 2.657439421746556e-09,
+     "kappa_M_QSD": 0.0008130421951489857,
+     "kappa_M_QSD_over_kappa_minus1": 0.03749249829348633,
+     "NZ_W0": [
+      [
+       -0.0004212313337956807,
+       0.00039181086136536394
+      ],
+      [
+       0.0004212313316511207,
+       -0.000391810861353305
+      ]
+     ],
+     "NZ_W0_Qstar": 0.4819071688170307,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 0.00010266472208878231,
+        "error": 3.2093177677697336e-05,
+        "bound": 0.45803404899046635,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3046227944503328,
+        "error": 0.06417587302790277,
+        "bound": 0.45803404897487826,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.9637558951835208,
+        "error": 0.20301480060738794,
+        "bound": 0.45803440959552266,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       },
+       "t=1/kappa": {
+        "Q": 0.6592078026188836,
+        "error": 0.1388652636333166,
+        "bound": 0.4580340489748897,
+        "holds": true,
+        "applicable": true,
+        "vacuous": false
+       }
+      }
+     }
+    },
+    {
+     "x_c": 1.0,
+     "x_c_effective": 1.0,
+     "Qstar": 0.22649187444446728,
+     "Gamma_plus": 0.00017749280219821545,
+     "Gamma_minus": 0.0006061679919630085,
+     "gamma_R": 97.39240683406634,
+     "gamma_O": 0.000391807890660263,
+     "gamma_R_over_kappa": 124278.77923675945,
+     "gamma_O_over_kappa": 0.4999712804053531,
+     "leak_over_spectral_R": 160669.00285954017,
+     "leak_over_spectral_O": 2.207457912702909,
+     "ell_R": 97.39240683406634,
+     "ell_O": 0.000391807890660263,
+     "ell_R_minus_gamma_R_rel": 0.0,
+     "delta_R": 1.2019331776319437,
+     "delta_O": 2.085810073292834e-06,
+     "C1gammaR_over_Delta": 12.860226080902619,
+     "C1gammaO_over_Delta": 5.1736456854972026e-05,
+     "LemmaA_bound_R": null,
+     "LemmaA_bound_O": 5.173913365442806e-05,
+     "LemmaA_holds": true,
+     "confinement_const_2Kd": null,
+     "identity10_correction_R": 97.39180066607429,
+     "identity10_correction_O": 0.00021431508846201942,
+     "identity10_residual_R_rel": 1.375390768612018e-10,
+     "identity10_residual_O_rel": 1.5836102069252984e-13,
+     "qbar_O": 0.5469908526003775,
+     "qbar_R": 0.4530092625232673,
+     "flux_form_residual_rel": 4.774735440427084e-10,
+     "sector_contrast_Pi_r1": 0.22650523919445453,
+     "f": 0.70715420142435,
+     "sum_ck2": 1.000000000000043,
+     "kappa_TST": 1993.4373283382436,
+     "kappa_TST_over_kappa": 2543750.233762658,
+     "kappa_TST_sum_rule_rel": 2.3952833211407007e-15,
+     "kappa_eff": {
+      "t=1/Delta": 11.61165498982824,
+      "t=3/Delta": 0.31342839592758254,
+      "t=10/Delta": 0.000794418961516995
+     },
+     "kappa_eff_over_kappa": {
+      "t=1/Delta": 14817.195241030973,
+      "t=3/Delta": 399.95416162557234,
+      "t=10/Delta": 1.0137280918427034
+     },
+     "tau_int": 373.6960040083809,
+     "tau_int_times_kappa": 0.2928509072760837,
+     "kappa_M_LE": 0.0026759718842954846,
+     "kappa_M_LE_over_kappa": 3.4147068530583553,
+     "e_M": 0.7071490927239162,
+     "record_bracket_definition": "[(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))]",
+     "eq16_lower": 0.7071388815384939,
+     "eq16_upper": 0.70715420142435,
+     "eq16_holds": true,
+     "record_bracket": [
+      0.000783647123422498,
+      0.000794418961516995
+     ],
+     "record_bracket_over_kappa": [
+      0.9999825552856187,
+      1.0137280918427034
+     ],
+     "bracket_contains_kappa": true,
+     "monotone_keff": true,
+     "guards": {
+      "gammaR_eig_vs_leak_rel": 3.064180860913447e-15,
+      "gammaO_eig_vs_leak_rel": 2.4519659805640102e-09,
+      "QSD_positive": true
+     },
+     "NZ_s_minus_kappa": 0.0007836607937601325,
+     "S3.0_residual_rel": 5.118175886568966e-10,
+     "kappa_M_QSD": 0.0017298759620102589,
+     "kappa_M_QSD_over_kappa_minus1": 1.207429508913736,
+     "NZ_W0": [
+      [
+       -0.0013380731134405269,
+       0.0003918028476218135
+      ],
+      [
+       0.0013380731112276293,
+       -0.000391802848569732
+      ]
+     ],
+     "NZ_W0_Qstar": 0.22649187395054923,
+     "confinement": {
+      "sigma_O": {
+       "t=10/Delta": {
+        "Q": 4.9568907344429785e-05,
+        "error": 0.00014567205406582518,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.14317035682782597,
+        "error": 0.42544653146092565,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      },
+      "sigma_R": {
+       "t=10/Delta": {
+        "Q": 0.45296197266819727,
+        "error": 1.3460297361269515,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       },
+       "t=1/kappa": {
+        "Q": 0.3098235928922106,
+        "error": 0.9206769285294049,
+        "bound": null,
+        "holds": null,
+        "applicable": false
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "dropped": [],
+ "convergence_change": {
+  "U0=3kT": {
+   "N": [
+    800,
+    1600
+   ],
+   "kappa": 1.8799260770308024e-05,
+   "delta_R": 0.0034252554096148025,
+   "C1": 3.132052216603398e-05
+  },
+  "U0=6kT": {
+   "N": [
+    800,
+    1600
+   ],
+   "kappa": 4.774098644277913e-05,
+   "delta_R": 0.00470285486033406,
+   "C1": 2.695267995544981e-05
+  },
+  "U0=10kT": {
+   "N": [
+    800,
+    1600
+   ],
+   "kappa": 8.601491976201192e-05,
+   "delta_R": 0.006173374868026826,
+   "C1": 4.9426074943292875e-05
+  }
+ },
+ "conclusion": [
+  "Premise I holds at every barrier: eps = 2.31e-02, 1.24e-03, 2.17e-05 for U0/kT = 3, 6, 10 (real, semisimple spectrum by reversibility).",
+  "Exact rate identity (P1 Eq. (10)) and mirror hold to max relative residual 1.4e-10 in every kept row (all thresholds); NZ identity kappa = s(-kappa) (P1 Eq. (S3.0)) to 3.1e-09.",
+  "Lemma A: actual delta <= bound in every row where the bound applies: True; at x_c = 0, delta_R = 5.90e-02, 4.46e-03, 1.02e-04 falls with eps. Bound not applicable (C1 gamma/Delta >= 1) at (U0, x_c) = [(3.0, 0.75), (3.0, 1.0), (6.0, 0.75), (6.0, 1.0), (10.0, 1.0)].",
+  "Sharp threshold at the barrier top: leak/spectral ratio gamma_R/Gamma_- at N_REF = 1.9867, 1.9813, 1.9756; with resolution (N, ratio): {'U0=3kT': [(100, 1.8982), (200, 1.9478), (400, 1.9735), (800, 1.9867), (1600, 1.9933)], 'U0=6kT': [(100, 1.8598), (200, 1.9273), (400, 1.963), (800, 1.9813), (1600, 1.9906)], 'U0=10kT': [(100, 1.8203), (200, 1.9059), (400, 1.9518), (800, 1.9756), (1600, 1.9877)]} -- it rises monotonically toward 2 as h -> 0 at every barrier (the continuum, absorbing-boundary value); raw leak rates are NOT the spectral rates; the O(1) correction is exactly the P1 Eq. (10) term.",
+  "Discretization convergence between the two finest kept N (relative change): {\"U0=3kT\": {\"N\": [800, 1600], \"kappa\": 1.88e-05, \"delta_R\": 0.00343, \"C1\": 3.13e-05}, \"U0=6kT\": {\"N\": [800, 1600], \"kappa\": 4.77e-05, \"delta_R\": 0.0047, \"C1\": 2.7e-05}, \"U0=10kT\": {\"N\": [800, 1600], \"kappa\": 8.6e-05, \"delta_R\": 0.00617, \"C1\": 4.94e-05}}.",
+  "Moved thresholds (x_c, gamma_R/Gamma_-, gamma_R/kappa, delta_R): {3.0: [(0.0, 1.987, 0.99, 0.059), (0.25, 4.695, 2.41, 0.121), (0.5, 15.726, 8.47, 0.272), (0.75, 57.152, 35.15, 0.637), (1.0, 174.514, 139.51, 1.32)], 6.0: [(0.0, 1.981, 0.99, 0.00446), (0.25, 7.964, 3.99, 0.0138), (0.5, 67.934, 34.36, 0.0665), (0.75, 634.48, 348.38, 0.357), (1.0, 3178.481, 2485.48, 1.23)], 10.0: [(0.0, 1.976, 0.99, 0.000102), (0.25, 15.153, 7.58, 0.000552), (0.5, 471.312, 235.88, 0.00946), (0.75, 16910.643, 8761.28, 0.186), (1.0, 160669.003, 124278.78, 1.2)]}. Moving x_c into the R well makes gamma_R >> kappa (Premise II(a)'s condition C1 gamma_R/Delta < 1 fails), delta_R grows and Lemma A stops applying, while P1 Eq. (10) stays exact.",
+  "kappa/kappa_Kramers = 0.8993, 0.9279, 0.9586: moves monotonically toward 1 as the barrier grows (leading-order Kramers, corrections O(kT/U0)).",
+  "Confinement (P1 Eq. (7)) from BOTH sigma_O and sigma_R at t = 10/Delta and 1/kappa holds in every checked (U0, x_c) row: True; checked rows (delta < 1): [(3.0, 0.0), (3.0, 0.25), (3.0, 0.5), (3.0, 0.75), (6.0, 0.0), (6.0, 0.25), (6.0, 0.5), (6.0, 0.75), (10.0, 0.0), (10.0, 0.25), (10.0, 0.5), (10.0, 0.75)], of which the bound is vacuous (>= 2) at [(3.0, 0.75)]; bound not applicable (delta >= 1): [(3.0, 1.0), (6.0, 1.0), (10.0, 1.0)].",
+  "P1 sec. 5.2: kappa_eff(t) decreases monotonically to kappa: True; certificate f(1-eps) <= e_M <= f holds: True; record bracket [(1-f)/tau_int, min(1/tau_int, kappa_eff(10/Delta))] contains kappa in every row: True; at x_c = 0 (tau_int kappa, bracket/kappa): {3.0: {'tau_int_kappa': 0.9848865, 'bracket_over_kappa': [0.9999061, 1.0]}, 6.0: {'tau_int_kappa': 0.99919955, 'bracket_over_kappa': [0.9999997, 1.0]}, 10.0: {'tau_int_kappa': 0.99998553, 'bracket_over_kappa': [1.0, 1.0]}}."
+ ]
+}
